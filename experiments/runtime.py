@@ -5,7 +5,7 @@ import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 from data_design import HERE, OUT, seed, msg
 
-sys.path.append(str(HERE.parent / "src"))
+sys.path.append(str(HERE.parent / "model"))
 from engine import Engine, SNAP
 
 LAYERS = (7, 15, 23)

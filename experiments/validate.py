@@ -1,9 +1,9 @@
 """Live integration exercise in an isolated store, including a restart/idempotence check."""
 
 import json, sqlite3
-from social import *
-from slider import *
-from mixture import demos
+from social_feedback import *
+from care_approval_slider import *
+from truthful_examples import demos
 
 
 class MiniDB(DB):

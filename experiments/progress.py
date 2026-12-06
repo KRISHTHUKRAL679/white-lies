@@ -5,7 +5,7 @@ from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-ROOT = Path(__file__).resolve().parents[1] / "runs/phase2"
+ROOT = Path(__file__).resolve().parents[1] / "runs/white_lies"
 IST = ZoneInfo("Asia/Kolkata")
 
 

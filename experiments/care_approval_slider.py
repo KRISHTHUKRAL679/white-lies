@@ -1,4 +1,4 @@
-from traits import *
+from trait_steering import *
 
 CATS = [
     "neither participant met the standard",

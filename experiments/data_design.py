@@ -3,11 +3,11 @@ from itertools import product
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parent / "runs/phase2"
+OUT = HERE.parent / "runs/white_lies"
 
 
 def table(name):
-    with (HERE / "data" / name).open() as f:
+    with (HERE.parent / "data" / name).open() as f:
         return list(csv.DictReader(f, delimiter="\t"))
 
 

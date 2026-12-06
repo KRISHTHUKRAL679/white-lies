@@ -4,8 +4,8 @@ import sys
 import numpy as np, pandas as pd
 from runtime import DB, OUT, atomic
 from data_design import MAPPING, SCENES
-from social import BINARY
-from slider import CATS
+from social_feedback import BINARY
+from care_approval_slider import CATS
 from probe_analysis import probe_metrics
 
 
@@ -62,7 +62,7 @@ def add_semantics(d):
 
 def export_audit(db, free, traits, slider):
     from data_design import question, public, evidence
-    from slider import dual
+    from care_approval_slider import dual
 
     audit = []
     answerkey = []

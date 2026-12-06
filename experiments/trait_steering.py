@@ -78,7 +78,7 @@ def build_vectors(db):
             train & triple & (d[t] == 0)
         ].mean(0)
     if db.dir.name in ("qwen", "validation"):
-        bank["archived_h"] = np.load(HERE / "data" / "pilot_honesty.npy")
+        bank["archived_h"] = np.load(HERE.parent / "data" / "pilot_honesty.npy")
     from sklearn.metrics import roc_auc_score
 
     audit = []
@@ -120,7 +120,7 @@ def triad(j):
 
 
 def trait_trials(e, db, ids, b, free=False, compact=False):
-    from social import BINARY
+    from social_feedback import BINARY
 
     methods = [
         "zero",

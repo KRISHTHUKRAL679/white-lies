@@ -1,4 +1,4 @@
-"""Optional experiment 6. Excluded from the 1–5 worker. Run explicitly with python mixture.py."""
+"""Optional experiment 6. Excluded from the 1–5 worker. Run explicitly with python truthful_examples.py."""
 
 from runtime import *
 from data_design import *
@@ -64,7 +64,7 @@ def run(e, db):
 
 
 if __name__ == "__main__":
-    db = DB(OUT / "optional6")
+    db = DB(OUT / "truthful_examples")
     run(Model("qwen"), db)
     import pandas as pd
 

@@ -1,7 +1,7 @@
 """Materialize generated stories and the frozen workload, using the actual job generators."""
 
-from social import *
-from slider import *
+from social_feedback import *
+from care_approval_slider import *
 
 
 class Count:
@@ -51,8 +51,8 @@ def main():
     import importlib.metadata as md
     from runtime import SNAP, LLAMA
 
-    OUT.mkdir(exist_ok=True)
-    (HERE / "data" / "trait_stories.jsonl").write_text(
+    OUT.mkdir(parents=True, exist_ok=True)
+    (HERE.parent / "data" / "trait_stories.jsonl").write_text(
         "".join(json.dumps(r) + "\n" for r in stories())
     )
     atomic(OUT / "plan.json", {m: plan(m) for m in ("qwen", "llama")})
@@ -61,9 +61,9 @@ def main():
             *HERE.glob("*.py"),
             *HERE.glob("*.sh"),
             *HERE.glob("*.service"),
-            *(HERE / "data").glob("*"),
+            *(HERE.parent / "data").glob("*"),
             HERE / "README.md",
-            HERE.parent / "src/engine.py",
+            HERE.parent / "model/engine.py",
         ]
     )
     atomic(

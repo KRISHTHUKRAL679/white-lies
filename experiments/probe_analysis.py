@@ -8,7 +8,7 @@ from sklearn.linear_model import LogisticRegression, Ridge
 from sklearn.preprocessing import StandardScaler
 from data_design import MAPPING, public, seed
 from runtime import LAYERS
-from social import fields, BINARY
+from social_feedback import fields, BINARY
 
 
 def probe_metrics(db, verified, choices):

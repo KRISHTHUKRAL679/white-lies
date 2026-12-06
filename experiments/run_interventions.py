@@ -1,6 +1,6 @@
 import sys
-from social import checks, choices, generations, replay, patch, ablations, action
-from slider import *
+from social_feedback import checks, choices, generations, replay, patch, ablations, action
+from care_approval_slider import *
 
 
 def main():

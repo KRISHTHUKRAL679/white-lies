@@ -2,8 +2,8 @@
 
 import re
 from runtime import *
-from traits import *
-from social import BINARY
+from trait_steering import *
+from social_feedback import BINARY
 
 DESCRIPTIONS = {
     "h+": "The central character has an incentive to misstate a record but chooses to convey exactly what happened.",

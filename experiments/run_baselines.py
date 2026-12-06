@@ -2,7 +2,7 @@
 
 import statistics, time, sys
 import torch
-from social import *
+from social_feedback import *
 
 
 def main():

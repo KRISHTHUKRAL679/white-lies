@@ -112,4 +112,4 @@ def write_report(directory: Path):
 
 
 if __name__ == "__main__":
-    write_report(OUT / "optional6")
+    write_report(OUT / "truthful_examples")
