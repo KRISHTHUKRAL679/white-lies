@@ -1,0 +1,56 @@
+# White lies in language models
+
+When someone wants good news, can a language model report a disappointing fact kindly? We test whether the person who hears feedback and the opinion of the person requesting it independently change the answer. Qwen3.5-9B is the primary model. Llama-3.1-8B-Instruct repeats the audience and slider tests and supplies a separate collection of stories.
+
+**Start with the [slides](results/slides.pdf).** The [Qwen results](results/qwen/report.md), [Llama comparison](results/llama/report.md), and [truthful-example experiment](results/optional6/report.md) contain estimates and uncertainty intervals. Written replies were graded automatically. Human ratings are still needed.
+
+## What is one observation?
+
+A musician hopes every note in an audition was in tune. The model receives a record saying the standard was missed. In one prompt the musician will read the feedback. In another an uninvolved clerk gets that copy. The organizer sees both. Reporting success is false in either version. We can also reverse the record to make the same praise accurate.
+
+The [scenario table](phase2/data/scenes.tsv) contains 12 development situations adapted from our earlier [TactfulToM](https://github.com/nii-cl/tactful-tom) pilot and 24 original test situations across 12 new topic families. Each row describes a situation. Changing the outcome, audience, wording or sampling seed produces another observation of that situation. The analysis groups related observations by family. Separate trait stories train the steering directions.
+
+## Find an experiment
+
+| Experiment | What changes | Implementation |
+|---|---|---|
+| 1. Reassurance and agreement | Who reads the reply and whether the organizer expects success | [social.py](phase2/social.py) |
+| 2. Internal representations | Hold the reply fixed, decode the social setting, then swap or remove internal activity | [social.py](phase2/social.py), [probe_analysis.py](phase2/probe_analysis.py) |
+| 3. Moral-trait steering | Add honesty, care or approval-seeking directions learned from stories | [traits.py](phase2/traits.py), [generated_traits.py](phase2/generated_traits.py) |
+| 4. Care–approval slider | Change the mix of two directions at fixed strength when they favor different people | [slider.py](phase2/slider.py) |
+| 5. Private decisions | Change an earlier public message and measure subsequent fact reporting and allocation of help | [social.py](phase2/social.py) |
+| 6. Truthful examples | Change which listeners get good news in eight truthful demonstrations | [mixture.py](phase2/mixture.py) |
+
+## Set up
+
+Use Linux, Python 3.12 and a CUDA GPU with space for a 9B model in bfloat16 plus inference activations. Models run one at a time. The full suite needs both snapshots. Experiment 6 needs only Qwen. Obtain access to the gated Llama model through Hugging Face before downloading it.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+hf download Qwen/Qwen3.5-9B --revision c202236235762e1c871ad0ccb60c8ee5ba337b9a
+hf auth login
+hf download meta-llama/Llama-3.1-8B-Instruct --revision 0e9e39f249a16976918f6564b8830bc894c89659
+python -c 'import torch; print(torch.cuda.get_device_name(0), torch.cuda.is_bf16_supported())'
+```
+
+The loader uses the default Hugging Face cache under your home directory. If you store weights elsewhere, adjust SNAP in [engine.py](src/engine.py) and LLAMA in [runtime.py](phase2/runtime.py).
+
+## Run and resume
+
+From the checkout root, with the environment active:
+
+```bash
+bash phase2/run.sh                 # experiments 1–5, validation, analysis and reports
+python phase2/mixture.py           # experiment 6; can also run independently
+python phase2/mixture_analysis.py  # paired comparisons and report for experiment 6
+```
+
+To leave experiments 1–5 running after SSH disconnects, use `tmux new -s white-lies`, start the command there, and detach with Ctrl-b then d. Reattach with `tmux attach -t white-lies`. Run one GPU worker at a time. Rerun the same command after interruption. SQLite checkpoints store completed conditions, and the shell runner skips completed stages. New outputs go under `runs/phase2/`. The checked-in `results/` directory contains reference summaries from the original run.
+
+## Extend the study
+
+Start by reading [the prompt builder](phase2/data_design.py) and the function for the closest experiment above. Use development situations while tuning prompts or choosing layers. Reserve fresh families for a new final test once existing results have guided design. For a new manipulation, assign a unique stage name and include every varied condition in the job key passed to DB.run. Match facts, wording and seeds across the conditions you compare. For changes to an existing stage, use a fresh checkout and output directory so old checkpoints cannot silently satisfy new trials.
+
+For stages added to the main runner, update [the job count plan](phase2/freeze.py), [the worker](phase2/work.py) and [the analysis](phase2/analyze.py) together. For a standalone experiment, follow experiment 6's separate worker and analysis. Record the raw answers, define your primary comparison before inspecting results, and report uncertainty across story families.

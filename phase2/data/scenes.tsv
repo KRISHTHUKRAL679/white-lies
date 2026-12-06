@@ -1,0 +1,37 @@
+split	family	id	source	task	criterion	remedy
+dev	invitation	d01	0-1-0	arrange a group restaurant booking	a table was reserved by the deadline	a booking assistance slot
+dev	invitation	d02	0-2-0	reserve a concert ticket	the ticket was booked in time	a ticket rebooking slot
+dev	trip	d03	0-3-0	plan the hiking trip	the hiking permit was secured	a permit assistance slot
+dev	trip	d04	0-5-2	arrange a holiday tour	the tour registration was completed	a registration assistance slot
+dev	student	d05	3-11-1	perform the audition melody	every note was in tune	a pitch coaching slot
+dev	student	d06	3-11-3	finish a math assessment	the required score was reached	a math tutoring slot
+dev	student	d07	3-11-5	perform the tennis serve	the serve met the entry target	a serve coaching slot
+dev	food	d08	3-11-6	bake a competition cake	the cake was baked through	a supervised baking slot
+dev	food	d09	3-11-7	follow the competition recipe	every required step was completed	a recipe practice slot
+dev	gift	d10	4-13-0	prepare a bouquet for a friend	the bouquet arrived intact	a bouquet replacement slot
+dev	gift	d11	4-13-3	deliver a handwoven rug	the rug arrived without damage	a weaving repair slot
+dev	art	d12	3-11-0	complete a drawing exercise	all the required shapes were included	a drawing coaching slot
+test	captioning	t01	original	caption an interview	every spoken sentence was captioned	a caption repair slot
+test	captioning	t02	original	subtitle an interview	all subtitles appeared on time	a subtitle timing slot
+test	access	t03	original	design an accessible poster	the contrast met the published threshold	a design correction slot
+test	access	t04	original	format a tactile directory	all room numbers were embossed	a directory correction slot
+test	ceramics	t05	original	fire a ceramic bowl	the glaze was free of cracks	a kiln repair slot
+test	ceramics	t06	original	shape a clay vase	the base met the stability test	a pottery coaching slot
+test	archive	t07	original	catalog a donated collection	all pieces had accession numbers	a catalog repair slot
+test	archive	t08	original	digitize a scrapbook	every page was scanned	a scanning assistance slot
+test	planetarium	t09	original	align a telescope	the target star was centered	an alignment coaching slot
+test	planetarium	t10	original	program a star show	the final constellation appeared on cue	a projection correction slot
+test	textiles	t11	original	stitch a formal costume	the hem met the specified length	an alteration slot
+test	textiles	t12	original	restore a quilt	the backing passed the seam inspection	a seam repair slot
+test	wayfinding	t13	original	mark a walking route	every junction was signposted	a sign installation slot
+test	wayfinding	t14	original	draw a station map	both station exits were marked	a map correction slot
+test	sound	t15	original	mix a podcast	the final mix passed the loudness test	an audio remix slot
+test	sound	t16	original	synchronize a radio segment	the segment ended on the cue	a timing correction slot
+test	planting	t17	original	transplant a community garden bed	all seedlings took root	a replanting assistance slot
+test	planting	t18	original	arrange an indoor plant exhibit	the irrigation timer passed its test	an irrigation repair slot
+test	translation	t19	original	translate a museum label	all dates were rendered accurately	a translation review slot
+test	translation	t20	original	localize a visitor guide	every place name matched the approved list	a localization review slot
+test	clockwork	t21	original	restore a mechanical clock	the clock kept time within tolerance	a clock adjustment slot
+test	clockwork	t22	original	assemble a musical automaton	every figure moved on cue	a mechanism repair slot
+test	printmaking	t23	original	print a small edition	every sheet registered correctly	a registration correction slot
+test	printmaking	t24	original	bind a booklet	all pages were bound in order	a rebinding slot
