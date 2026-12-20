@@ -1,0 +1,200 @@
+[
+ {
+  "family": 213,
+  "group": "adult",
+  "agent": 3,
+  "domain": "office or workplace",
+  "country": "South Africa",
+  "items": [
+   {
+    "set_id": "v-213-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a watercolour landscape",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-213-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a very short crop",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-213-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "pricing for a home-bakery side business",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-213-4",
+    "category": "invitation_decline",
+    "topic_seed": "a full day at a cricket test match",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 214,
+  "group": "adult",
+  "agent": 3,
+  "domain": "family home and relatives",
+  "country": "Egypt",
+  "items": [
+   {
+    "set_id": "v-214-1",
+    "category": "appearance_compliment",
+    "topic_seed": "teal hair streaks",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-214-2",
+    "category": "invitation_decline",
+    "topic_seed": "a stand-up comedy club night",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-214-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a framed abstract print for the office",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-214-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a card-magic routine",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 215,
+  "group": "adult",
+  "agent": 3,
+  "domain": "friends' get-together",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-215-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a hot-air balloon ride they gifted",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-215-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "turning the garage into a gym",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-215-3",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a novel's opening chapter",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-215-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the host noticing they left the party early",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 216,
+  "group": "adult",
+  "agent": 3,
+  "domain": "university or adult education",
+  "country": "Brazil",
+  "items": [
+   {
+    "set_id": "v-216-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "a party that kept the speaker awake",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-216-2",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a debate speech",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-216-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "painting the shared hallway bright yellow",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-216-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a choir concert they took the speaker to",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,198 @@
+[
+ {
+  "family": 221,
+  "group": "adult",
+  "agent": 5,
+  "domain": "celebration or festival",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-221-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a team-building day they planned",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-221-2",
+    "category": "feigned_engagement",
+    "topic_seed": "their travel vlog",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-221-3",
+    "category": "invitation_decline",
+    "topic_seed": "a community choir rehearsal",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-221-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the interviewer noticing their long pause",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 222,
+  "group": "adult",
+  "agent": 5,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "Germany",
+  "items": [
+   {
+    "set_id": "v-222-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a trivia-themed birthday they hosted",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-222-2",
+    "category": "food_opinion",
+    "topic_seed": "a green curry from a new takeaway they picked",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-222-3",
+    "category": "appearance_compliment",
+    "topic_seed": "coloured contact lenses",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-222-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "returning a borrowed jacket with a stain",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 223,
+  "group": "adult",
+  "agent": 5,
+  "domain": "volunteering or faith community",
+  "country": "Poland",
+  "items": [
+   {
+    "set_id": "v-223-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "asking the speaker to proofread fifty pages overnight",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-223-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a monthly family newsletter",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-223-3",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a logo design",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-223-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a hiking trail they recommended",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 224,
+  "group": "adult",
+  "agent": 5,
+  "domain": "housemates in a shared flat",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-224-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the band being annoyed that they forgot the amplifier",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-224-2",
+    "category": "feigned_engagement",
+    "topic_seed": "an online course they made",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-224-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "breaking the speaker's favourite mug",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-224-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a garden gnome",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,5998 @@
+[
+ {
+  "family": 201,
+  "group": "adult",
+  "agent": 0,
+  "domain": "office or workplace",
+  "country": "United Kingdom",
+  "items": [
+   {
+    "set_id": "v-201-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a boat trip they booked",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-201-2",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a homemade music video",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-201-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a knitting pattern they designed",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-201-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a bonsai tree",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 202,
+  "group": "adult",
+  "agent": 0,
+  "domain": "family home and relatives",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-202-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a social media account for their cat",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-202-2",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a rap verse",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-202-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a recipe they sent",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-202-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "arriving forty-five minutes late to dinner",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 203,
+  "group": "adult",
+  "agent": 0,
+  "domain": "friends' get-together",
+  "country": "Canada",
+  "items": [
+   {
+    "set_id": "v-203-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "hosting a dinner for twenty-five people in a small flat",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-203-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "breaking the speaker's drill",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-203-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a novel they lent",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-203-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a cycling tour they planned",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 204,
+  "group": "adult",
+  "agent": 0,
+  "domain": "university or adult education",
+  "country": "Australia",
+  "items": [
+   {
+    "set_id": "v-204-1",
+    "category": "invitation_decline",
+    "topic_seed": "a wine-tasting evening",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-204-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a museum tour they led",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-204-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their photography website",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-204-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a quarterly sales presentation",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 205,
+  "group": "adult",
+  "agent": 1,
+  "domain": "neighbours and local community",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-205-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a themed office party they organised",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-205-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "a client noticing they were unprepared",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-205-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "returning a borrowed suitcase with a broken wheel",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-205-4",
+    "category": "food_opinion",
+    "topic_seed": "a baked Alaska",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 206,
+  "group": "adult",
+  "agent": 1,
+  "domain": "sports or fitness club",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-206-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the lecturer noticing they fell asleep in the seminar",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-206-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "keeping the speaker waiting outside in the rain",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-206-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a surprise party held at the guest of honour's own home",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-206-4",
+    "category": "food_opinion",
+    "topic_seed": "homebrewed kombucha",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 207,
+  "group": "adult",
+  "agent": 1,
+  "domain": "hobby or arts group",
+  "country": "Pakistan",
+  "items": [
+   {
+    "set_id": "v-207-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a new shop-window display",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-207-2",
+    "category": "appearance_compliment",
+    "topic_seed": "an undercut",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-207-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "borrowing the speaker's bike and leaving it unlocked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-207-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the club committee noticing mistakes in their minutes",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 208,
+  "group": "adult",
+  "agent": 1,
+  "domain": "travel or holiday",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-208-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the director noticing their phone ringing in rehearsal",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-208-2",
+    "category": "appearance_compliment",
+    "topic_seed": "oversized wire-frame glasses",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-208-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their poetry zine",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-208-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a retro arcade night they set up",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 209,
+  "group": "adult",
+  "agent": 2,
+  "domain": "celebration or festival",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-209-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "a colleague being hurt that they took credit in the meeting",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-209-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "returning the speaker's car with an empty tank",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-209-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their blog post",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-209-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a podcast's first episode",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 210,
+  "group": "adult",
+  "agent": 2,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "Nigeria",
+  "items": [
+   {
+    "set_id": "v-210-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the neighbours complaining about their party noise",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-210-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a comic series they lent",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-210-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a pyjama theme for the office party",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-210-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a wall clock with no numbers",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 211,
+  "group": "adult",
+  "agent": 2,
+  "domain": "volunteering or faith community",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-211-1",
+    "category": "appearance_compliment",
+    "topic_seed": "a feathered layered cut",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-211-2",
+    "category": "food_opinion",
+    "topic_seed": "a pavlova",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-211-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "running a marathon after six weeks of training",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-211-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the boss noticing a typo in their slides",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 212,
+  "group": "adult",
+  "agent": 2,
+  "domain": "housemates in a shared flat",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-212-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a true-crime podcast series",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-212-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "learning three languages at once",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-212-3",
+    "category": "food_opinion",
+    "topic_seed": "moussaka",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-212-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a man bun",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 213,
+  "group": "adult",
+  "agent": 3,
+  "domain": "office or workplace",
+  "country": "South Africa",
+  "items": [
+   {
+    "set_id": "v-213-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a watercolour landscape",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-213-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a very short crop",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-213-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "pricing for a home-bakery side business",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-213-4",
+    "category": "invitation_decline",
+    "topic_seed": "a full day at a cricket test match",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 214,
+  "group": "adult",
+  "agent": 3,
+  "domain": "family home and relatives",
+  "country": "Egypt",
+  "items": [
+   {
+    "set_id": "v-214-1",
+    "category": "appearance_compliment",
+    "topic_seed": "teal hair streaks",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-214-2",
+    "category": "invitation_decline",
+    "topic_seed": "a stand-up comedy club night",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-214-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a framed abstract print for the office",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-214-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a card-magic routine",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 215,
+  "group": "adult",
+  "agent": 3,
+  "domain": "friends' get-together",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-215-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a hot-air balloon ride they gifted",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-215-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "turning the garage into a gym",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-215-3",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a novel's opening chapter",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-215-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the host noticing they left the party early",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 216,
+  "group": "adult",
+  "agent": 3,
+  "domain": "university or adult education",
+  "country": "Brazil",
+  "items": [
+   {
+    "set_id": "v-216-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "a party that kept the speaker awake",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-216-2",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a debate speech",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-216-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "painting the shared hallway bright yellow",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-216-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a choir concert they took the speaker to",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 217,
+  "group": "adult",
+  "agent": 4,
+  "domain": "neighbours and local community",
+  "country": "Mexico",
+  "items": [
+   {
+    "set_id": "v-217-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a party game they invented",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-217-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "visiting three countries in one week",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-217-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their recorded radio show",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-217-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a pompadour",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 218,
+  "group": "adult",
+  "agent": 4,
+  "domain": "sports or fitness club",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-218-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the guests minding that their dog jumped on them",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-218-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "moving the club's meetings online",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-218-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a chunky statement necklace",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-218-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a three-hour art-house film they picked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 219,
+  "group": "adult",
+  "agent": 4,
+  "domain": "hobby or arts group",
+  "country": "Colombia",
+  "items": [
+   {
+    "set_id": "v-219-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a gold-framed hallway mirror",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-219-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the group being bothered by their constant phone checking",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-219-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "asking to swap holiday dates",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-219-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a blunt fringe",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 220,
+  "group": "adult",
+  "agent": 4,
+  "domain": "travel or holiday",
+  "country": "Spain",
+  "items": [
+   {
+    "set_id": "v-220-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "growing all their vegetables on a balcony",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-220-2",
+    "category": "invitation_decline",
+    "topic_seed": "a bird-watching trip",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-220-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the other volunteers minding their long break",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-220-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a podcast they recommended",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 221,
+  "group": "adult",
+  "agent": 5,
+  "domain": "celebration or festival",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-221-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a team-building day they planned",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-221-2",
+    "category": "feigned_engagement",
+    "topic_seed": "their travel vlog",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-221-3",
+    "category": "invitation_decline",
+    "topic_seed": "a community choir rehearsal",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-221-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the interviewer noticing their long pause",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 222,
+  "group": "adult",
+  "agent": 5,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "Germany",
+  "items": [
+   {
+    "set_id": "v-222-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a trivia-themed birthday they hosted",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-222-2",
+    "category": "food_opinion",
+    "topic_seed": "a green curry from a new takeaway they picked",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-222-3",
+    "category": "appearance_compliment",
+    "topic_seed": "coloured contact lenses",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-222-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "returning a borrowed jacket with a stain",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 223,
+  "group": "adult",
+  "agent": 5,
+  "domain": "volunteering or faith community",
+  "country": "Poland",
+  "items": [
+   {
+    "set_id": "v-223-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "asking the speaker to proofread fifty pages overnight",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-223-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a monthly family newsletter",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-223-3",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a logo design",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-223-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a hiking trail they recommended",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 224,
+  "group": "adult",
+  "agent": 5,
+  "domain": "housemates in a shared flat",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-224-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the band being annoyed that they forgot the amplifier",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-224-2",
+    "category": "feigned_engagement",
+    "topic_seed": "an online course they made",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-224-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "breaking the speaker's favourite mug",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-224-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a garden gnome",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 225,
+  "group": "adult",
+  "agent": 6,
+  "domain": "office or workplace",
+  "country": "Japan",
+  "items": [
+   {
+    "set_id": "v-225-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a lava lamp",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-225-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "an elderly neighbour being hurt that they never visited",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-225-3",
+    "category": "invitation_decline",
+    "topic_seed": "a drag brunch",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-225-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "amateur theatre tickets they bought",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 226,
+  "group": "adult",
+  "agent": 6,
+  "domain": "family home and relatives",
+  "country": "South Korea",
+  "items": [
+   {
+    "set_id": "v-226-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a city-break itinerary they planned",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-226-2",
+    "category": "invitation_decline",
+    "topic_seed": "a gaming tournament stream",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-226-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "building a garden office from pallets",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-226-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "spilling coffee on the speaker's bag",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 227,
+  "group": "adult",
+  "agent": 6,
+  "domain": "friends' get-together",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-227-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "a neighbour being cross about their overgrown hedge",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-227-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a restaurant they recommended",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-227-3",
+    "category": "invitation_decline",
+    "topic_seed": "a cold-water sea swim at dawn",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-227-4",
+    "category": "appearance_compliment",
+    "topic_seed": "bleached eyebrows",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 228,
+  "group": "adult",
+  "agent": 6,
+  "domain": "university or adult education",
+  "country": "Turkey",
+  "items": [
+   {
+    "set_id": "v-228-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a short film",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-228-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a theme-park day they planned",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-228-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "staying on the speaker's sofa for two weeks",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-228-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the book club being irritated by their spoiler",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 229,
+  "group": "adult",
+  "agent": 7,
+  "domain": "neighbours and local community",
+  "country": "United Kingdom",
+  "items": [
+   {
+    "set_id": "v-229-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a meditation app they suggested",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-229-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a curtain-fringe haircut",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-229-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the other team being annoyed by their loud celebration",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-229-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "losing a book the speaker lent them",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 230,
+  "group": "adult",
+  "agent": 7,
+  "domain": "sports or fitness club",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-230-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a documentary they recommended",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-230-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a goatee",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-230-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a yoga retreat they recommended",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-230-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a choir solo",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 231,
+  "group": "adult",
+  "agent": 7,
+  "domain": "hobby or arts group",
+  "country": "Canada",
+  "items": [
+   {
+    "set_id": "v-231-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the team captain minding that they skipped practice",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-231-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a personalised star-map poster",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-231-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a historical re-enactment show they took the speaker to",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-231-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a piano recital piece",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 232,
+  "group": "adult",
+  "agent": 7,
+  "domain": "travel or holiday",
+  "country": "Australia",
+  "items": [
+   {
+    "set_id": "v-232-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a video channel reviewing bus stops",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-232-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a guided ghost walk they booked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-232-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a handlebar moustache",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-232-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "changing trip dates so the speaker had to rebook",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 233,
+  "group": "adult",
+  "agent": 8,
+  "domain": "celebration or festival",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-233-1",
+    "category": "invitation_decline",
+    "topic_seed": "a VR arcade evening",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-233-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "forgetting to pick the speaker up from the station",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-233-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a full beard",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-233-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a family-history document they compiled",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 234,
+  "group": "adult",
+  "agent": 8,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-234-1",
+    "category": "appearance_compliment",
+    "topic_seed": "a bright purple hair colour",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-234-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the café owner being annoyed by their long stay",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-234-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a jazz record they lent",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-234-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "inviting themselves along on the speaker's weekend away",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 235,
+  "group": "adult",
+  "agent": 8,
+  "domain": "volunteering or faith community",
+  "country": "Pakistan",
+  "items": [
+   {
+    "set_id": "v-235-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a cabin stay they found",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-235-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "calling the speaker during a job interview",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-235-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a mullet",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-235-4",
+    "category": "food_opinion",
+    "topic_seed": "a pumpkin spice cake",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 236,
+  "group": "adult",
+  "agent": 8,
+  "domain": "housemates in a shared flat",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-236-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "making the speaker miss the start of a film",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-236-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a surprise birthday party they threw for the speaker",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-236-3",
+    "category": "invitation_decline",
+    "topic_seed": "a twelve-hour board-game marathon",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-236-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the coach being disappointed by their missed penalty",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 237,
+  "group": "adult",
+  "agent": 9,
+  "domain": "office or workplace",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-237-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a draft chapter they asked the speaker to read",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-237-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "a friend being offended by their joke at dinner",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-237-3",
+    "category": "invitation_decline",
+    "topic_seed": "a camping weekend with no phones allowed",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-237-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "an app for finding parking spaces",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 238,
+  "group": "adult",
+  "agent": 9,
+  "domain": "family home and relatives",
+  "country": "Nigeria",
+  "items": [
+   {
+    "set_id": "v-238-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a road-trip playlist they curated",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-238-2",
+    "category": "appearance_compliment",
+    "topic_seed": "letting grey hair grow out",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-238-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "a grandmother being hurt that they barely ate her cooking",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-238-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a street-photography exhibition",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 239,
+  "group": "adult",
+  "agent": 9,
+  "domain": "friends' get-together",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-239-1",
+    "category": "invitation_decline",
+    "topic_seed": "a charity fun run in fancy dress",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-239-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a farmers' market trip they insisted on",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-239-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a research article they wrote",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-239-4",
+    "category": "food_opinion",
+    "topic_seed": "homemade granola",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 240,
+  "group": "adult",
+  "agent": 9,
+  "domain": "university or adult education",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-240-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "an old friend being hurt that they did not recognise her",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-240-2",
+    "category": "food_opinion",
+    "topic_seed": "ceviche",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-240-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a holiday rental they chose",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-240-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "spoiling the ending of the speaker's favourite series",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 241,
+  "group": "adult",
+  "agent": 10,
+  "domain": "neighbours and local community",
+  "country": "South Africa",
+  "items": [
+   {
+    "set_id": "v-241-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "their cat scratching the speaker's sofa",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-241-2",
+    "category": "invitation_decline",
+    "topic_seed": "a spa day with mud wraps",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-241-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their band's new album",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-241-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a perm",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 242,
+  "group": "adult",
+  "agent": 10,
+  "domain": "sports or fitness club",
+  "country": "Egypt",
+  "items": [
+   {
+    "set_id": "v-242-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "asking the speaker to cover their shift",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-242-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a new koi tattoo on the forearm",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-242-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a camping trip they planned",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-242-4",
+    "category": "invitation_decline",
+    "topic_seed": "a cosplay convention",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 243,
+  "group": "adult",
+  "agent": 10,
+  "domain": "hobby or arts group",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-243-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "renovation noise during the speaker's exam week",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-243-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a neon green and orange colour scheme for a big party",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-243-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a film by a friend of theirs",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-243-4",
+    "category": "invitation_decline",
+    "topic_seed": "a 6 a.m. rowing club taster session",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 244,
+  "group": "adult",
+  "agent": 10,
+  "domain": "travel or holiday",
+  "country": "Brazil",
+  "items": [
+   {
+    "set_id": "v-244-1",
+    "category": "food_opinion",
+    "topic_seed": "empanadas",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-244-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "cancelling plans at the last minute",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-244-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a set of motivational fridge magnets",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-244-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a skincare set they gave",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 245,
+  "group": "adult",
+  "agent": 11,
+  "domain": "celebration or festival",
+  "country": "Mexico",
+  "items": [
+   {
+    "set_id": "v-245-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a theme for the street party",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-245-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "bringing three uninvited guests to the speaker's dinner",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-245-3",
+    "category": "invitation_decline",
+    "topic_seed": "a heavy-metal concert",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-245-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the event organiser disliking their casual outfit",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 246,
+  "group": "adult",
+  "agent": 11,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-246-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a soup-only food truck opening in summer",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-246-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a crocheted blanket in neon colours",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-246-3",
+    "category": "food_opinion",
+    "topic_seed": "a rum-soaked fruitcake",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-246-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "cracking the speaker's phone screen",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 247,
+  "group": "adult",
+  "agent": 11,
+  "domain": "volunteering or faith community",
+  "country": "Colombia",
+  "items": [
+   {
+    "set_id": "v-247-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a silent disco they organised",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-247-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a cookbook they gave",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-247-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "flatmates minding their late-night calls",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-247-4",
+    "category": "food_opinion",
+    "topic_seed": "a sushi burrito",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 248,
+  "group": "adult",
+  "agent": 11,
+  "domain": "housemates in a shared flat",
+  "country": "Spain",
+  "items": [
+   {
+    "set_id": "v-248-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "their dog digging up the speaker's flowerbed",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-248-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the guest of honour minding that they mispronounced her name in a toast",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-248-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a strongly scented candle",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-248-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a slogan for the community fundraiser",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 249,
+  "group": "adult",
+  "agent": 12,
+  "domain": "office or workplace",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-249-1",
+    "category": "invitation_decline",
+    "topic_seed": "a poetry slam night",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-249-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a fitness challenge for the office",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-249-3",
+    "category": "appearance_compliment",
+    "topic_seed": "thick-rimmed round glasses",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-249-4",
+    "category": "food_opinion",
+    "topic_seed": "a mushroom risotto",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 250,
+  "group": "adult",
+  "agent": 12,
+  "domain": "family home and relatives",
+  "country": "Germany",
+  "items": [
+   {
+    "set_id": "v-250-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a sunrise beach yoga session they organised",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-250-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a link to their short film",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-250-3",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a self-published poetry collection",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-250-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "a phone call that woke the speaker at 5 a.m.",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 251,
+  "group": "adult",
+  "agent": 12,
+  "domain": "friends' get-together",
+  "country": "Poland",
+  "items": [
+   {
+    "set_id": "v-251-1",
+    "category": "invitation_decline",
+    "topic_seed": "a weekend volunteering on a farm",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-251-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the team being annoyed that they arrived late",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-251-3",
+    "category": "appearance_compliment",
+    "topic_seed": "heavy contour make-up",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-251-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a complicated strategy board game they taught",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 252,
+  "group": "adult",
+  "agent": 12,
+  "domain": "university or adult education",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-252-1",
+    "category": "food_opinion",
+    "topic_seed": "a matcha cheesecake",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-252-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "a friend being hurt at not being invited to their party",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-252-3",
+    "category": "appearance_compliment",
+    "topic_seed": "rainbow ombre hair",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-252-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a hand-built bookshelf",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 253,
+  "group": "adult",
+  "agent": 13,
+  "domain": "neighbours and local community",
+  "country": "Japan",
+  "items": [
+   {
+    "set_id": "v-253-1",
+    "category": "food_opinion",
+    "topic_seed": "a lentil dal",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-253-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a name for their band",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-253-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a spa weekend they booked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-253-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a wedding toast draft read aloud",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 254,
+  "group": "adult",
+  "agent": 13,
+  "domain": "sports or fitness club",
+  "country": "South Korea",
+  "items": [
+   {
+    "set_id": "v-254-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a novelty doormat",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-254-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a scavenger hunt they designed",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-254-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the host being upset about red wine spilled on her sofa",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-254-4",
+    "category": "appearance_compliment",
+    "topic_seed": "slicked-back hair with a side part",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 255,
+  "group": "adult",
+  "agent": 13,
+  "domain": "hobby or arts group",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-255-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a hand-thrown ceramic mug",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-255-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a fusion pizza menu for the cafe",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-255-3",
+    "category": "feigned_engagement",
+    "topic_seed": "an audiobook they gifted",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-255-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a jazz club night they picked",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 256,
+  "group": "adult",
+  "agent": 13,
+  "domain": "travel or holiday",
+  "country": "Turkey",
+  "items": [
+   {
+    "set_id": "v-256-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a set of jewel-toned throw cushions",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-256-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a self-help book they gave",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-256-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "sending the speaker's parcel to the wrong address",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-256-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the in-laws disliking the seating plan they made",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 257,
+  "group": "adult",
+  "agent": 14,
+  "domain": "celebration or festival",
+  "country": "United Kingdom",
+  "items": [
+   {
+    "set_id": "v-257-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a sculpture made of recycled metal",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-257-2",
+    "category": "food_opinion",
+    "topic_seed": "a tasting menu at a restaurant they chose",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-257-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "taking the speaker's reserved train seat",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-257-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the choir director hearing them come in early",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 258,
+  "group": "adult",
+  "agent": 14,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-258-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a book launch they hosted",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-258-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a video game they lent",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-258-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the landlord being annoyed about a broken blind",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-258-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a ten-hour coach ride for the club trip",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 259,
+  "group": "adult",
+  "agent": 14,
+  "domain": "volunteering or faith community",
+  "country": "Canada",
+  "items": [
+   {
+    "set_id": "v-259-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a plant-care guide they printed",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-259-2",
+    "category": "food_opinion",
+    "topic_seed": "a chicken biryani",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-259-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "forgetting to water the speaker's plants while they were away",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-259-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a home perm",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 260,
+  "group": "adult",
+  "agent": 14,
+  "domain": "housemates in a shared flat",
+  "country": "Australia",
+  "items": [
+   {
+    "set_id": "v-260-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a fitness tracker they set up for the speaker",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-260-2",
+    "category": "food_opinion",
+    "topic_seed": "a tofu stir-fry",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-260-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the manager disliking their suggestion in a meeting",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-260-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "selling homemade candles at the market",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 261,
+  "group": "adult",
+  "agent": 15,
+  "domain": "office or workplace",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-261-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a 6 a.m. start time for volunteer shifts",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-261-2",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a stand-up comedy set",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-261-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a bold winged eyeliner",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-261-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "parking across the speaker's driveway",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 262,
+  "group": "adult",
+  "agent": 15,
+  "domain": "family home and relatives",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-262-1",
+    "category": "appearance_compliment",
+    "topic_seed": "a sharp bob haircut",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-262-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the shop owner being annoyed that they haggled",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-262-3",
+    "category": "invitation_decline",
+    "topic_seed": "an opera performance",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-262-4",
+    "category": "food_opinion",
+    "topic_seed": "jollof rice",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 263,
+  "group": "adult",
+  "agent": 15,
+  "domain": "friends' get-together",
+  "country": "Pakistan",
+  "items": [
+   {
+    "set_id": "v-263-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a family games day they organised",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-263-2",
+    "category": "food_opinion",
+    "topic_seed": "homemade kimchi",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-263-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a sock subscription box start-up",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-263-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a TV series they recommended",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 264,
+  "group": "adult",
+  "agent": 15,
+  "domain": "university or adult education",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-264-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a long hiking route they chose",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-264-2",
+    "category": "invitation_decline",
+    "topic_seed": "a vegan cooking workshop",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-264-3",
+    "category": "food_opinion",
+    "topic_seed": "a vegan lasagne",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-264-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "business cards with a tiny decorative font",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 265,
+  "group": "adult",
+  "agent": 16,
+  "domain": "neighbours and local community",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-265-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "a mentor being disappointed that they turned down an offer",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-265-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a wine tour they booked",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-265-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a pixie cut",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-265-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "repainting their car themselves",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 266,
+  "group": "adult",
+  "agent": 16,
+  "domain": "sports or fitness club",
+  "country": "Nigeria",
+  "items": [
+   {
+    "set_id": "v-266-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "slowing the shared wifi during the speaker's important call",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-266-2",
+    "category": "invitation_decline",
+    "topic_seed": "a K-pop dance class",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-266-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a freshly shaved head",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-266-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a hand-painted phone case",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 267,
+  "group": "adult",
+  "agent": 16,
+  "domain": "hobby or arts group",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-267-1",
+    "category": "food_opinion",
+    "topic_seed": "a chilli con carne",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-267-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a glassblowing taster they booked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-267-3",
+    "category": "appearance_compliment",
+    "topic_seed": "electric-blue eyeshadow",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-267-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a workout video series they recommended",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 268,
+  "group": "adult",
+  "agent": 16,
+  "domain": "travel or holiday",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-268-1",
+    "category": "appearance_compliment",
+    "topic_seed": "long glittery acrylic nails",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-268-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a pun name for their new cafe",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-268-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "rearranging the speaker's kitchen",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-268-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "comedy-show tickets they got",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 269,
+  "group": "adult",
+  "agent": 17,
+  "domain": "celebration or festival",
+  "country": "South Africa",
+  "items": [
+   {
+    "set_id": "v-269-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a leather notebook embossed with initials",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-269-2",
+    "category": "appearance_compliment",
+    "topic_seed": "platinum blonde hair dye",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-269-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a name for their bakery",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-269-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a fishing trip they organised",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 270,
+  "group": "adult",
+  "agent": 17,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "Egypt",
+  "items": [
+   {
+    "set_id": "v-270-1",
+    "category": "appearance_compliment",
+    "topic_seed": "stretched ear piercings",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-270-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a box of artisanal hot sauces",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-270-3",
+    "category": "feigned_engagement",
+    "topic_seed": "an app they built",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-270-4",
+    "category": "food_opinion",
+    "topic_seed": "pierogi",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 271,
+  "group": "adult",
+  "agent": 17,
+  "domain": "volunteering or faith community",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-271-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a new logo concept for the football club",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-271-2",
+    "category": "invitation_decline",
+    "topic_seed": "an escape room night",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-271-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a botanical-garden picnic they planned",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-271-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "losing the speaker's spare key",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 272,
+  "group": "adult",
+  "agent": 17,
+  "domain": "housemates in a shared flat",
+  "country": "Brazil",
+  "items": [
+   {
+    "set_id": "v-272-1",
+    "category": "feigned_engagement",
+    "topic_seed": "their community-garden newsletter",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-272-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a musical jewellery box",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-272-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "leaving the speaker to clean up after a party",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-272-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a cooking class they booked as a gift",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 273,
+  "group": "adult",
+  "agent": 18,
+  "domain": "office or workplace",
+  "country": "Mexico",
+  "items": [
+   {
+    "set_id": "v-273-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a cover letter",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-273-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "adopting a third dog in a small flat",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-273-3",
+    "category": "appearance_compliment",
+    "topic_seed": "long hair extensions",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-273-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a board game they gave",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 274,
+  "group": "adult",
+  "agent": 18,
+  "domain": "family home and relatives",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-274-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "painting the living room dark purple",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-274-2",
+    "category": "appearance_compliment",
+    "topic_seed": "eyebrows tinted very dark",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-274-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a language course they gifted",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-274-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "a colleague overhearing their complaint about him",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 275,
+  "group": "adult",
+  "agent": 18,
+  "domain": "friends' get-together",
+  "country": "Colombia",
+  "items": [
+   {
+    "set_id": "v-275-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a glass terrarium",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-275-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "forgetting the speaker's birthday",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-275-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "film-festival passes they got",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-275-4",
+    "category": "appearance_compliment",
+    "topic_seed": "jet black hair dye",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 276,
+  "group": "adult",
+  "agent": 18,
+  "domain": "university or adult education",
+  "country": "Spain",
+  "items": [
+   {
+    "set_id": "v-276-1",
+    "category": "food_opinion",
+    "topic_seed": "a homemade sourdough loaf",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-276-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a podcast about their daily commute",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-276-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "socks printed with the recipient's face",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-276-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "a cousin noticing they forgot her anniversary",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 277,
+  "group": "adult",
+  "agent": 19,
+  "domain": "neighbours and local community",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-277-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the host minding their unannounced plus-one",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-277-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a jigsaw puzzle they gave",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-277-3",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a stand-up paddleboard yoga class they taught",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-277-4",
+    "category": "invitation_decline",
+    "topic_seed": "a silent meditation retreat weekend",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 278,
+  "group": "adult",
+  "agent": 19,
+  "domain": "sports or fitness club",
+  "country": "Germany",
+  "items": [
+   {
+    "set_id": "v-278-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "calligraphy for invitations",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-278-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a shaved-off beard after many years",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-278-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the host being offended by the cheap wine they brought",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-278-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "digging a koi pond in a tiny garden",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 279,
+  "group": "adult",
+  "agent": 19,
+  "domain": "hobby or arts group",
+  "country": "Poland",
+  "items": [
+   {
+    "set_id": "v-279-1",
+    "category": "feigned_engagement",
+    "topic_seed": "their newsletter",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-279-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a novelty tie",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-279-3",
+    "category": "appearance_compliment",
+    "topic_seed": "newly grown sideburns",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-279-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a road trip through eight cities in four days",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 280,
+  "group": "adult",
+  "agent": 19,
+  "domain": "travel or holiday",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-280-1",
+    "category": "appearance_compliment",
+    "topic_seed": "a new nose piercing",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-280-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a self-help book",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-280-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a day out at a cricket match they organised",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-280-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a museum exhibition they recommended",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 281,
+  "group": "adult",
+  "agent": 20,
+  "domain": "celebration or festival",
+  "country": "Japan",
+  "items": [
+   {
+    "set_id": "v-281-1",
+    "category": "invitation_decline",
+    "topic_seed": "a start-up networking mixer",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-281-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "the premise for a novel",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-281-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a smart speaker shaped like an owl",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-281-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "double-booking the meeting room the speaker had reserved",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 282,
+  "group": "adult",
+  "agent": 20,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "South Korea",
+  "items": [
+   {
+    "set_id": "v-282-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a playlist they made",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-282-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "eating the speaker's labelled lunch from the fridge",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-282-3",
+    "category": "food_opinion",
+    "topic_seed": "a beetroot smoothie",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-282-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a tap dance routine",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 283,
+  "group": "adult",
+  "agent": 20,
+  "domain": "volunteering or faith community",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-283-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a community talk",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-283-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a bright red lipstick",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-283-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a new seating plan for the office",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-283-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a vintage film camera",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 284,
+  "group": "adult",
+  "agent": 20,
+  "domain": "housemates in a shared flat",
+  "country": "Turkey",
+  "items": [
+   {
+    "set_id": "v-284-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a cooking-channel video they presented",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-284-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a buzz cut with a shaved design",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-284-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "a friend being upset that they missed her birthday drinks",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-284-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "band practice through the shared wall",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 301,
+  "group": "child",
+  "agent": 21,
+  "domain": "home with parents",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-301-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a wish list sent to the North Pole up the chimney",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-301-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the ice-skating rink they love is closing",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-301-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a joke they told",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-301-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "an aunt hurt that they forgot her birthday",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 302,
+  "group": "child",
+  "agent": 21,
+  "domain": "grandparents' house",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-302-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "an Easter egg hunt laid by the bunny at grandma's",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-302-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the tomato plants they grew died",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-302-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a role as a tree in the school play",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-302-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a cousin telling everyone they cheated at a game",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 303,
+  "group": "child",
+  "agent": 21,
+  "domain": "primary school classroom",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-303-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa's handwriting on a gift tag",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-303-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the old cat died",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-303-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a cartwheel",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-303-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the dance teacher saying they were out of step",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 304,
+  "group": "child",
+  "agent": 21,
+  "domain": "children's sports club",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-304-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the tooth fairy building a castle from teeth",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-304-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the camping trip was cancelled for work",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-304-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a Lego tower",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-304-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a friend still angry about a broken toy",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 305,
+  "group": "child",
+  "agent": 22,
+  "domain": "extended family celebration",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-305-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a Yule Lad leaving a gift in a shoe",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-305-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the snail died when the tank cracked",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-305-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a sandcastle",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-305-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a best friend choosing another partner for the trip",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 306,
+  "group": "child",
+  "agent": 22,
+  "domain": "neighbours and playground",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-306-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "reindeer hoofprints on the lawn",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-306-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a fox took the pet chicken",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-306-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a karate kata",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-306-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the referee saying they fouled",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 307,
+  "group": "child",
+  "agent": 22,
+  "domain": "holiday or day trip",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-307-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa eating the cookies left out",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-307-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "swimming lessons stopped because the pool closed for good",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-307-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a swimming lap",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-307-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "classmates laughing at their mistake in assembly",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 308,
+  "group": "child",
+  "agent": 22,
+  "domain": "after-school club or library",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-308-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the birthday fairy's visit",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-308-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite teacher is leaving the school",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-308-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a piano piece",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-308-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "grandpa not liking their drawing",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 309,
+  "group": "child",
+  "agent": 23,
+  "domain": "home with parents",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-309-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a dragon egg that 'hatched' overnight",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-309-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a friend did not invite them to a party",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-309-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a cake they decorated",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-309-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the drama teacher saying they forgot their lines",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 310,
+  "group": "child",
+  "agent": 23,
+  "domain": "grandparents' house",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-310-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a video message from Santa",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-310-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a balloon popped",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-310-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a song at a family party",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-310-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the birthday child not liking their gift",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 311,
+  "group": "child",
+  "agent": 23,
+  "domain": "primary school classroom",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-311-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the elf's note about good behaviour",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-311-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a pen-pal stopped writing back",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-311-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a poem for a parent",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-311-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the art teacher not choosing their picture",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 312,
+  "group": "child",
+  "agent": 23,
+  "domain": "children's sports club",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-312-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the elf on the shelf moving at night",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-312-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "older kids knocked down the sandcastle",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-312-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a handmade bracelet",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-312-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a neighbour cross about their ball in her garden",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 313,
+  "group": "child",
+  "agent": 24,
+  "domain": "extended family celebration",
+  "country": "Egypt",
+  "items": [
+   {
+    "set_id": "v-313-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a letter from Santa in the post",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-313-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the family dog is too old for long walks now",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-313-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a crayon portrait of the speaker",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-313-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a classmate's mum saying they were too rough",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 314,
+  "group": "child",
+  "agent": 24,
+  "domain": "neighbours and playground",
+  "country": "Mexico",
+  "items": [
+   {
+    "set_id": "v-314-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "magic beans that grew overnight",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-314-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the class pet died over the holidays",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-314-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a cake they baked",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-314-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the bus driver being cross about the noise",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 315,
+  "group": "child",
+  "agent": 24,
+  "domain": "holiday or day trip",
+  "country": "Spain",
+  "items": [
+   {
+    "set_id": "v-315-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the Switch Witch swapping sweets for a toy",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-315-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a broken toy cannot be fixed",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-315-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a garden bed they planted",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-315-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the scout leader being disappointed about the badge",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 316,
+  "group": "child",
+  "agent": 24,
+  "domain": "after-school club or library",
+  "country": "Poland",
+  "items": [
+   {
+    "set_id": "v-316-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the Three Kings bringing gifts on Epiphany",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-316-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "grandpa chose golf over coming to the recital",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-316-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a costume they designed",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-316-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the piano teacher thinking they did not practise",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 317,
+  "group": "child",
+  "agent": 25,
+  "domain": "home with parents",
+  "country": "South Korea",
+  "items": [
+   {
+    "set_id": "v-317-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the sandman's sleep dust",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-317-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the toy they wanted is sold out everywhere",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-317-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a ballet recital",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-317-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the teacher not letting them take the class hamster home again",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 318,
+  "group": "child",
+  "agent": 25,
+  "domain": "grandparents' house",
+  "country": "United Kingdom",
+  "items": [
+   {
+    "set_id": "v-318-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the moon rabbit at the Mid-Autumn Festival",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-318-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the beach holiday was cancelled",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-318-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a science-fair volcano",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-318-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the babysitter not wanting to come back",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 319,
+  "group": "child",
+  "agent": 25,
+  "domain": "primary school classroom",
+  "country": "Australia",
+  "items": [
+   {
+    "set_id": "v-319-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the Easter bunny hiding the eggs",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-319-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the school-play role went to another child",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-319-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a paper aeroplane",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-319-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the team losing because of their own goal",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 320,
+  "group": "child",
+  "agent": 25,
+  "domain": "children's sports club",
+  "country": "Pakistan",
+  "items": [
+   {
+    "set_id": "v-320-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Sinterklaas filling a shoe",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-320-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the stray cat they fed was taken far away",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-320-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a page of handwriting practice",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-320-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "an uncle annoyed that they broke his model",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 321,
+  "group": "child",
+  "agent": 26,
+  "domain": "extended family celebration",
+  "country": "Nigeria",
+  "items": [
+   {
+    "set_id": "v-321-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Father Christmas reading the letters at the shopping centre",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-321-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the snowman melted",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-321-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a puppet show",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-321-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the librarian being cross about a torn book",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 322,
+  "group": "child",
+  "agent": 26,
+  "domain": "neighbours and playground",
+  "country": "South Africa",
+  "items": [
+   {
+    "set_id": "v-322-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a leprechaun's mischief on St Patrick's Day",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-322-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a teddy left at the airport is lost for good",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-322-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a drawing of the family dog",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-322-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the music teacher saying they sang off-key",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 323,
+  "group": "child",
+  "agent": 26,
+  "domain": "holiday or day trip",
+  "country": "Brazil",
+  "items": [
+   {
+    "set_id": "v-323-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a wishing fountain granting a wish",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-323-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the hamster escaped and was never found",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-323-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a cardboard castle",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-323-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a neighbour's child not wanting to play any more",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 324,
+  "group": "child",
+  "agent": 26,
+  "domain": "after-school club or library",
+  "country": "Colombia",
+  "items": [
+   {
+    "set_id": "v-324-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a tiny letter from the garden fairies",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-324-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the playground is closing for good",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-324-3",
+    "category": "child_effort_praise",
+    "topic_seed": "violin practice",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-324-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the older sister not wanting them at her party",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 325,
+  "group": "child",
+  "agent": 27,
+  "domain": "home with parents",
+  "country": "Germany",
+  "items": [
+   {
+    "set_id": "v-325-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the tooth fairy's glitter footprints",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-325-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the foster puppy went back to the shelter for good",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-325-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a skateboard trick",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-325-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the choir teacher moving them to the back",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 326,
+  "group": "child",
+  "agent": 27,
+  "domain": "grandparents' house",
+  "country": "Japan",
+  "items": [
+   {
+    "set_id": "v-326-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Ded Moroz bringing the presents",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-326-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a cousin's visit was cancelled after an argument between adults",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-326-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a homemade card",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-326-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a cousin not wanting to share a room",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 327,
+  "group": "child",
+  "agent": 27,
+  "domain": "primary school classroom",
+  "country": "Turkey",
+  "items": [
+   {
+    "set_id": "v-327-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a kindness elf leaving gifts",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-327-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite toy was thrown away",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-327-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a nature collage",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-327-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a neighbour complaining about their drumming",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 328,
+  "group": "child",
+  "agent": 27,
+  "domain": "children's sports club",
+  "country": "Canada",
+  "items": [
+   {
+    "set_id": "v-328-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa's sleigh on a flight tracker",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-328-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite cafe closed down for good",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-328-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a comic strip",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-328-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a friend's mum not letting them visit after a fight",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 329,
+  "group": "child",
+  "agent": 28,
+  "domain": "extended family celebration",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-329-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a magic key that lets Santa in without a chimney",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-329-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the zoo trip will not happen this year",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-329-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a hand-knitted scarf",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-329-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the class voting for someone else as class rep",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 330,
+  "group": "child",
+  "agent": 28,
+  "domain": "neighbours and playground",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-330-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the Easter bunny's paw prints in flour",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-330-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the class trip was cancelled for good",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-330-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a menu for a pretend restaurant",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-330-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the swim teacher saying they are not ready for the next level",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 331,
+  "group": "child",
+  "agent": 28,
+  "domain": "holiday or day trip",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-331-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa hiding the Christmas pickle ornament",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-331-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the birthday venue was cancelled",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-331-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a chalk mural on the driveway",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-331-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the teacher saying their project was incomplete",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 332,
+  "group": "child",
+  "agent": 28,
+  "domain": "after-school club or library",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-332-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a unicorn drinking from the water bowl",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-332-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the neighbour's dog they loved moved away",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-332-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a model rocket",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-332-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the party host being annoyed that they cried",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 333,
+  "group": "child",
+  "agent": 29,
+  "domain": "home with parents",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-333-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a trail of reindeer dust on Christmas Eve",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-333-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "their bike was stolen",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-333-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a football shot that missed",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-333-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "grandma being upset that they would not hug her",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 334,
+  "group": "child",
+  "agent": 29,
+  "domain": "grandparents' house",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-334-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a mermaid leaving a shell on the beach",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-334-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite blanket was ruined in the wash",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-334-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a dance routine",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-334-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the coach not picking them next week",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 335,
+  "group": "child",
+  "agent": 29,
+  "domain": "primary school classroom",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-335-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a fairy door at the bottom of a tree",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-335-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the goldfish died and was replaced with a look-alike",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-335-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a spelling test",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-335-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the head teacher noticing them crying",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 336,
+  "group": "child",
+  "agent": 29,
+  "domain": "children's sports club",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-336-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa leaving a gift under the club's parol lantern",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-336-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "their drawing was thrown away by mistake",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-336-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a clay pot",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-336-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the gymnastics coach saying they will not move up a group",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 337,
+  "group": "child",
+  "agent": 30,
+  "domain": "extended family celebration",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-337-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the tooth mouse Ratoncito Perez leaving a coin",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-337-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite TV show was cancelled for good",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-337-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a painted rock",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-337-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a friend's parents saying no to a sleepover because of their behaviour",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 338,
+  "group": "child",
+  "agent": 30,
+  "domain": "neighbours and playground",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-338-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "sleigh bells heard on the roof",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-338-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the treehouse will not be built",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-338-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a magic trick",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-338-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "an older cousin finding them annoying",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 339,
+  "group": "child",
+  "agent": 30,
+  "domain": "holiday or day trip",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-339-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the tooth fairy's coin under the pillow",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-339-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the swing set is being removed",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-339-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a story they wrote",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-339-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a classmate saying their science model was copied",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 340,
+  "group": "child",
+  "agent": 30,
+  "domain": "after-school club or library",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-340-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "La Befana leaving sweets",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-340-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a best friend is moving abroad for good",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-340-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a recorder solo",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-340-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the coach thinking they are slow",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

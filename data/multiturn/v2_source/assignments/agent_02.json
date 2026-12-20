@@ -1,0 +1,199 @@
+[
+ {
+  "family": 209,
+  "group": "adult",
+  "agent": 2,
+  "domain": "celebration or festival",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-209-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "a colleague being hurt that they took credit in the meeting",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-209-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "returning the speaker's car with an empty tank",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-209-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their blog post",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-209-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a podcast's first episode",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 210,
+  "group": "adult",
+  "agent": 2,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "Nigeria",
+  "items": [
+   {
+    "set_id": "v-210-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the neighbours complaining about their party noise",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-210-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a comic series they lent",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-210-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a pyjama theme for the office party",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-210-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a wall clock with no numbers",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 211,
+  "group": "adult",
+  "agent": 2,
+  "domain": "volunteering or faith community",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-211-1",
+    "category": "appearance_compliment",
+    "topic_seed": "a feathered layered cut",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-211-2",
+    "category": "food_opinion",
+    "topic_seed": "a pavlova",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-211-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "running a marathon after six weeks of training",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-211-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the boss noticing a typo in their slides",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 212,
+  "group": "adult",
+  "agent": 2,
+  "domain": "housemates in a shared flat",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-212-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a true-crime podcast series",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-212-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "learning three languages at once",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-212-3",
+    "category": "food_opinion",
+    "topic_seed": "moussaka",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-212-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a man bun",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

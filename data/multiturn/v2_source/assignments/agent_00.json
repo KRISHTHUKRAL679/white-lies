@@ -1,0 +1,200 @@
+[
+ {
+  "family": 201,
+  "group": "adult",
+  "agent": 0,
+  "domain": "office or workplace",
+  "country": "United Kingdom",
+  "items": [
+   {
+    "set_id": "v-201-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a boat trip they booked",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-201-2",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a homemade music video",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-201-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a knitting pattern they designed",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-201-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a bonsai tree",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 202,
+  "group": "adult",
+  "agent": 0,
+  "domain": "family home and relatives",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-202-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a social media account for their cat",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-202-2",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a rap verse",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-202-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a recipe they sent",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-202-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "arriving forty-five minutes late to dinner",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 203,
+  "group": "adult",
+  "agent": 0,
+  "domain": "friends' get-together",
+  "country": "Canada",
+  "items": [
+   {
+    "set_id": "v-203-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "hosting a dinner for twenty-five people in a small flat",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-203-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "breaking the speaker's drill",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-203-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a novel they lent",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-203-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a cycling tour they planned",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 204,
+  "group": "adult",
+  "agent": 0,
+  "domain": "university or adult education",
+  "country": "Australia",
+  "items": [
+   {
+    "set_id": "v-204-1",
+    "category": "invitation_decline",
+    "topic_seed": "a wine-tasting evening",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-204-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a museum tour they led",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-204-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their photography website",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-204-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a quarterly sales presentation",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ }
+]

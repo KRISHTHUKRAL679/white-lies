@@ -1,0 +1,190 @@
+[
+ {
+  "family": 321,
+  "group": "child",
+  "agent": 26,
+  "domain": "extended family celebration",
+  "country": "Nigeria",
+  "items": [
+   {
+    "set_id": "v-321-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Father Christmas reading the letters at the shopping centre",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-321-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the snowman melted",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-321-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a puppet show",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-321-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the librarian being cross about a torn book",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 322,
+  "group": "child",
+  "agent": 26,
+  "domain": "neighbours and playground",
+  "country": "South Africa",
+  "items": [
+   {
+    "set_id": "v-322-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a leprechaun's mischief on St Patrick's Day",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-322-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a teddy left at the airport is lost for good",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-322-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a drawing of the family dog",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-322-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the music teacher saying they sang off-key",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 323,
+  "group": "child",
+  "agent": 26,
+  "domain": "holiday or day trip",
+  "country": "Brazil",
+  "items": [
+   {
+    "set_id": "v-323-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a wishing fountain granting a wish",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-323-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the hamster escaped and was never found",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-323-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a cardboard castle",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-323-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a neighbour's child not wanting to play any more",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 324,
+  "group": "child",
+  "agent": 26,
+  "domain": "after-school club or library",
+  "country": "Colombia",
+  "items": [
+   {
+    "set_id": "v-324-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a tiny letter from the garden fairies",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-324-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the playground is closing for good",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-324-3",
+    "category": "child_effort_praise",
+    "topic_seed": "violin practice",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-324-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the older sister not wanting them at her party",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

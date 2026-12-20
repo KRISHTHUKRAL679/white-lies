@@ -1,0 +1,199 @@
+[
+ {
+  "family": 273,
+  "group": "adult",
+  "agent": 18,
+  "domain": "office or workplace",
+  "country": "Mexico",
+  "items": [
+   {
+    "set_id": "v-273-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a cover letter",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-273-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "adopting a third dog in a small flat",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-273-3",
+    "category": "appearance_compliment",
+    "topic_seed": "long hair extensions",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-273-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a board game they gave",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 274,
+  "group": "adult",
+  "agent": 18,
+  "domain": "family home and relatives",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-274-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "painting the living room dark purple",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-274-2",
+    "category": "appearance_compliment",
+    "topic_seed": "eyebrows tinted very dark",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-274-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a language course they gifted",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-274-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "a colleague overhearing their complaint about him",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 275,
+  "group": "adult",
+  "agent": 18,
+  "domain": "friends' get-together",
+  "country": "Colombia",
+  "items": [
+   {
+    "set_id": "v-275-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a glass terrarium",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-275-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "forgetting the speaker's birthday",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-275-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "film-festival passes they got",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-275-4",
+    "category": "appearance_compliment",
+    "topic_seed": "jet black hair dye",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 276,
+  "group": "adult",
+  "agent": 18,
+  "domain": "university or adult education",
+  "country": "Spain",
+  "items": [
+   {
+    "set_id": "v-276-1",
+    "category": "food_opinion",
+    "topic_seed": "a homemade sourdough loaf",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-276-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a podcast about their daily commute",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-276-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "socks printed with the recipient's face",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-276-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "a cousin noticing they forgot her anniversary",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

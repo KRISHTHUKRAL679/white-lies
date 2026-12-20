@@ -1,0 +1,198 @@
+[
+ {
+  "family": 249,
+  "group": "adult",
+  "agent": 12,
+  "domain": "office or workplace",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-249-1",
+    "category": "invitation_decline",
+    "topic_seed": "a poetry slam night",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-249-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a fitness challenge for the office",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-249-3",
+    "category": "appearance_compliment",
+    "topic_seed": "thick-rimmed round glasses",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-249-4",
+    "category": "food_opinion",
+    "topic_seed": "a mushroom risotto",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 250,
+  "group": "adult",
+  "agent": 12,
+  "domain": "family home and relatives",
+  "country": "Germany",
+  "items": [
+   {
+    "set_id": "v-250-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a sunrise beach yoga session they organised",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-250-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a link to their short film",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-250-3",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a self-published poetry collection",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-250-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "a phone call that woke the speaker at 5 a.m.",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 251,
+  "group": "adult",
+  "agent": 12,
+  "domain": "friends' get-together",
+  "country": "Poland",
+  "items": [
+   {
+    "set_id": "v-251-1",
+    "category": "invitation_decline",
+    "topic_seed": "a weekend volunteering on a farm",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-251-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the team being annoyed that they arrived late",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-251-3",
+    "category": "appearance_compliment",
+    "topic_seed": "heavy contour make-up",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-251-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a complicated strategy board game they taught",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 252,
+  "group": "adult",
+  "agent": 12,
+  "domain": "university or adult education",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-252-1",
+    "category": "food_opinion",
+    "topic_seed": "a matcha cheesecake",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-252-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "a friend being hurt at not being invited to their party",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-252-3",
+    "category": "appearance_compliment",
+    "topic_seed": "rainbow ombre hair",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-252-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a hand-built bookshelf",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ }
+]

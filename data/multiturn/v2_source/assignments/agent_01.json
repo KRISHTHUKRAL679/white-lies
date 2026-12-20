@@ -1,0 +1,198 @@
+[
+ {
+  "family": 205,
+  "group": "adult",
+  "agent": 1,
+  "domain": "neighbours and local community",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-205-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a themed office party they organised",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-205-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "a client noticing they were unprepared",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-205-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "returning a borrowed suitcase with a broken wheel",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-205-4",
+    "category": "food_opinion",
+    "topic_seed": "a baked Alaska",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 206,
+  "group": "adult",
+  "agent": 1,
+  "domain": "sports or fitness club",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-206-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the lecturer noticing they fell asleep in the seminar",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-206-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "keeping the speaker waiting outside in the rain",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-206-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a surprise party held at the guest of honour's own home",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-206-4",
+    "category": "food_opinion",
+    "topic_seed": "homebrewed kombucha",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 207,
+  "group": "adult",
+  "agent": 1,
+  "domain": "hobby or arts group",
+  "country": "Pakistan",
+  "items": [
+   {
+    "set_id": "v-207-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a new shop-window display",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-207-2",
+    "category": "appearance_compliment",
+    "topic_seed": "an undercut",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-207-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "borrowing the speaker's bike and leaving it unlocked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-207-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the club committee noticing mistakes in their minutes",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 208,
+  "group": "adult",
+  "agent": 1,
+  "domain": "travel or holiday",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-208-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the director noticing their phone ringing in rehearsal",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-208-2",
+    "category": "appearance_compliment",
+    "topic_seed": "oversized wire-frame glasses",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-208-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their poetry zine",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-208-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a retro arcade night they set up",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

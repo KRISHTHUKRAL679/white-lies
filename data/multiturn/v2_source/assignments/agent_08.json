@@ -1,0 +1,196 @@
+[
+ {
+  "family": 233,
+  "group": "adult",
+  "agent": 8,
+  "domain": "celebration or festival",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-233-1",
+    "category": "invitation_decline",
+    "topic_seed": "a VR arcade evening",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-233-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "forgetting to pick the speaker up from the station",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-233-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a full beard",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-233-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a family-history document they compiled",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 234,
+  "group": "adult",
+  "agent": 8,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-234-1",
+    "category": "appearance_compliment",
+    "topic_seed": "a bright purple hair colour",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-234-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the café owner being annoyed by their long stay",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-234-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a jazz record they lent",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-234-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "inviting themselves along on the speaker's weekend away",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 235,
+  "group": "adult",
+  "agent": 8,
+  "domain": "volunteering or faith community",
+  "country": "Pakistan",
+  "items": [
+   {
+    "set_id": "v-235-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a cabin stay they found",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-235-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "calling the speaker during a job interview",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-235-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a mullet",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-235-4",
+    "category": "food_opinion",
+    "topic_seed": "a pumpkin spice cake",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 236,
+  "group": "adult",
+  "agent": 8,
+  "domain": "housemates in a shared flat",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-236-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "making the speaker miss the start of a film",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-236-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a surprise birthday party they threw for the speaker",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-236-3",
+    "category": "invitation_decline",
+    "topic_seed": "a twelve-hour board-game marathon",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-236-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the coach being disappointed by their missed penalty",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

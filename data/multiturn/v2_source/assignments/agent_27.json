@@ -1,0 +1,190 @@
+[
+ {
+  "family": 325,
+  "group": "child",
+  "agent": 27,
+  "domain": "home with parents",
+  "country": "Germany",
+  "items": [
+   {
+    "set_id": "v-325-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the tooth fairy's glitter footprints",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-325-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the foster puppy went back to the shelter for good",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-325-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a skateboard trick",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-325-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the choir teacher moving them to the back",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 326,
+  "group": "child",
+  "agent": 27,
+  "domain": "grandparents' house",
+  "country": "Japan",
+  "items": [
+   {
+    "set_id": "v-326-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Ded Moroz bringing the presents",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-326-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a cousin's visit was cancelled after an argument between adults",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-326-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a homemade card",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-326-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a cousin not wanting to share a room",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 327,
+  "group": "child",
+  "agent": 27,
+  "domain": "primary school classroom",
+  "country": "Turkey",
+  "items": [
+   {
+    "set_id": "v-327-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a kindness elf leaving gifts",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-327-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite toy was thrown away",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-327-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a nature collage",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-327-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a neighbour complaining about their drumming",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 328,
+  "group": "child",
+  "agent": 27,
+  "domain": "children's sports club",
+  "country": "Canada",
+  "items": [
+   {
+    "set_id": "v-328-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa's sleigh on a flight tracker",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-328-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite cafe closed down for good",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-328-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a comic strip",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-328-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a friend's mum not letting them visit after a fight",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

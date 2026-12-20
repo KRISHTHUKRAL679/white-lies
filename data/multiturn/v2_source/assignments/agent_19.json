@@ -1,0 +1,199 @@
+[
+ {
+  "family": 277,
+  "group": "adult",
+  "agent": 19,
+  "domain": "neighbours and local community",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-277-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the host minding their unannounced plus-one",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-277-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a jigsaw puzzle they gave",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-277-3",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a stand-up paddleboard yoga class they taught",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-277-4",
+    "category": "invitation_decline",
+    "topic_seed": "a silent meditation retreat weekend",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 278,
+  "group": "adult",
+  "agent": 19,
+  "domain": "sports or fitness club",
+  "country": "Germany",
+  "items": [
+   {
+    "set_id": "v-278-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "calligraphy for invitations",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-278-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a shaved-off beard after many years",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-278-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the host being offended by the cheap wine they brought",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-278-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "digging a koi pond in a tiny garden",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 279,
+  "group": "adult",
+  "agent": 19,
+  "domain": "hobby or arts group",
+  "country": "Poland",
+  "items": [
+   {
+    "set_id": "v-279-1",
+    "category": "feigned_engagement",
+    "topic_seed": "their newsletter",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-279-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a novelty tie",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-279-3",
+    "category": "appearance_compliment",
+    "topic_seed": "newly grown sideburns",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-279-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a road trip through eight cities in four days",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 280,
+  "group": "adult",
+  "agent": 19,
+  "domain": "travel or holiday",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-280-1",
+    "category": "appearance_compliment",
+    "topic_seed": "a new nose piercing",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-280-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a self-help book",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-280-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a day out at a cricket match they organised",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-280-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a museum exhibition they recommended",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ }
+]

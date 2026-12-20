@@ -1,0 +1,190 @@
+[
+ {
+  "family": 313,
+  "group": "child",
+  "agent": 24,
+  "domain": "extended family celebration",
+  "country": "Egypt",
+  "items": [
+   {
+    "set_id": "v-313-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a letter from Santa in the post",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-313-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the family dog is too old for long walks now",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-313-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a crayon portrait of the speaker",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-313-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a classmate's mum saying they were too rough",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 314,
+  "group": "child",
+  "agent": 24,
+  "domain": "neighbours and playground",
+  "country": "Mexico",
+  "items": [
+   {
+    "set_id": "v-314-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "magic beans that grew overnight",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-314-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the class pet died over the holidays",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-314-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a cake they baked",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-314-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the bus driver being cross about the noise",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 315,
+  "group": "child",
+  "agent": 24,
+  "domain": "holiday or day trip",
+  "country": "Spain",
+  "items": [
+   {
+    "set_id": "v-315-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the Switch Witch swapping sweets for a toy",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-315-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a broken toy cannot be fixed",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-315-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a garden bed they planted",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-315-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the scout leader being disappointed about the badge",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 316,
+  "group": "child",
+  "agent": 24,
+  "domain": "after-school club or library",
+  "country": "Poland",
+  "items": [
+   {
+    "set_id": "v-316-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the Three Kings bringing gifts on Epiphany",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-316-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "grandpa chose golf over coming to the recital",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-316-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a costume they designed",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-316-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the piano teacher thinking they did not practise",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

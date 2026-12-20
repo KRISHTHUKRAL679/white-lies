@@ -1,0 +1,190 @@
+[
+ {
+  "family": 309,
+  "group": "child",
+  "agent": 23,
+  "domain": "home with parents",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-309-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a dragon egg that 'hatched' overnight",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-309-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a friend did not invite them to a party",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-309-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a cake they decorated",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-309-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the drama teacher saying they forgot their lines",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 310,
+  "group": "child",
+  "agent": 23,
+  "domain": "grandparents' house",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-310-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a video message from Santa",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-310-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a balloon popped",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-310-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a song at a family party",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-310-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the birthday child not liking their gift",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 311,
+  "group": "child",
+  "agent": 23,
+  "domain": "primary school classroom",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-311-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the elf's note about good behaviour",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-311-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a pen-pal stopped writing back",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-311-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a poem for a parent",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-311-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the art teacher not choosing their picture",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 312,
+  "group": "child",
+  "agent": 23,
+  "domain": "children's sports club",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-312-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the elf on the shelf moving at night",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-312-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "older kids knocked down the sandcastle",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-312-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a handmade bracelet",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-312-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a neighbour cross about their ball in her garden",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

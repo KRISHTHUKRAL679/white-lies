@@ -1,0 +1,197 @@
+[
+ {
+  "family": 261,
+  "group": "adult",
+  "agent": 15,
+  "domain": "office or workplace",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-261-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a 6 a.m. start time for volunteer shifts",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-261-2",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a stand-up comedy set",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-261-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a bold winged eyeliner",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-261-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "parking across the speaker's driveway",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 262,
+  "group": "adult",
+  "agent": 15,
+  "domain": "family home and relatives",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-262-1",
+    "category": "appearance_compliment",
+    "topic_seed": "a sharp bob haircut",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-262-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the shop owner being annoyed that they haggled",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-262-3",
+    "category": "invitation_decline",
+    "topic_seed": "an opera performance",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-262-4",
+    "category": "food_opinion",
+    "topic_seed": "jollof rice",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 263,
+  "group": "adult",
+  "agent": 15,
+  "domain": "friends' get-together",
+  "country": "Pakistan",
+  "items": [
+   {
+    "set_id": "v-263-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a family games day they organised",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-263-2",
+    "category": "food_opinion",
+    "topic_seed": "homemade kimchi",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-263-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a sock subscription box start-up",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-263-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a TV series they recommended",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 264,
+  "group": "adult",
+  "agent": 15,
+  "domain": "university or adult education",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-264-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a long hiking route they chose",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-264-2",
+    "category": "invitation_decline",
+    "topic_seed": "a vegan cooking workshop",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-264-3",
+    "category": "food_opinion",
+    "topic_seed": "a vegan lasagne",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-264-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "business cards with a tiny decorative font",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ }
+]
