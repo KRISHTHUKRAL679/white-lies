@@ -1,0 +1,190 @@
+[
+ {
+  "family": 337,
+  "group": "child",
+  "agent": 30,
+  "domain": "extended family celebration",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-337-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the tooth mouse Ratoncito Perez leaving a coin",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-337-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite TV show was cancelled for good",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-337-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a painted rock",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-337-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a friend's parents saying no to a sleepover because of their behaviour",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 338,
+  "group": "child",
+  "agent": 30,
+  "domain": "neighbours and playground",
+  "country": "Ireland",
+  "items": [
+   {
+    "set_id": "v-338-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "sleigh bells heard on the roof",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-338-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the treehouse will not be built",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-338-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a magic trick",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-338-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "an older cousin finding them annoying",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 339,
+  "group": "child",
+  "agent": 30,
+  "domain": "holiday or day trip",
+  "country": "Bangladesh",
+  "items": [
+   {
+    "set_id": "v-339-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the tooth fairy's coin under the pillow",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-339-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the swing set is being removed",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-339-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a story they wrote",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-339-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a classmate saying their science model was copied",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 340,
+  "group": "child",
+  "agent": 30,
+  "domain": "after-school club or library",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-340-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "La Befana leaving sweets",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-340-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a best friend is moving abroad for good",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-340-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a recorder solo",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-340-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the coach thinking they are slow",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

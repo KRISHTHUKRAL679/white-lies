@@ -1,0 +1,200 @@
+[
+ {
+  "family": 229,
+  "group": "adult",
+  "agent": 7,
+  "domain": "neighbours and local community",
+  "country": "United Kingdom",
+  "items": [
+   {
+    "set_id": "v-229-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a meditation app they suggested",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-229-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a curtain-fringe haircut",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-229-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the other team being annoyed by their loud celebration",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-229-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "losing a book the speaker lent them",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 230,
+  "group": "adult",
+  "agent": 7,
+  "domain": "sports or fitness club",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-230-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a documentary they recommended",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-230-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a goatee",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-230-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a yoga retreat they recommended",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-230-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a choir solo",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 231,
+  "group": "adult",
+  "agent": 7,
+  "domain": "hobby or arts group",
+  "country": "Canada",
+  "items": [
+   {
+    "set_id": "v-231-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the team captain minding that they skipped practice",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-231-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a personalised star-map poster",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-231-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a historical re-enactment show they took the speaker to",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-231-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a piano recital piece",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 232,
+  "group": "adult",
+  "agent": 7,
+  "domain": "travel or holiday",
+  "country": "Australia",
+  "items": [
+   {
+    "set_id": "v-232-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a video channel reviewing bus stops",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-232-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a guided ghost walk they booked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-232-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a handlebar moustache",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-232-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "changing trip dates so the speaker had to rebook",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

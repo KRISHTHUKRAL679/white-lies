@@ -1,0 +1,197 @@
+[
+ {
+  "family": 245,
+  "group": "adult",
+  "agent": 11,
+  "domain": "celebration or festival",
+  "country": "Mexico",
+  "items": [
+   {
+    "set_id": "v-245-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a theme for the street party",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-245-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "bringing three uninvited guests to the speaker's dinner",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-245-3",
+    "category": "invitation_decline",
+    "topic_seed": "a heavy-metal concert",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-245-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the event organiser disliking their casual outfit",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 246,
+  "group": "adult",
+  "agent": 11,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-246-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a soup-only food truck opening in summer",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-246-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a crocheted blanket in neon colours",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-246-3",
+    "category": "food_opinion",
+    "topic_seed": "a rum-soaked fruitcake",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-246-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "cracking the speaker's phone screen",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 247,
+  "group": "adult",
+  "agent": 11,
+  "domain": "volunteering or faith community",
+  "country": "Colombia",
+  "items": [
+   {
+    "set_id": "v-247-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a silent disco they organised",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-247-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a cookbook they gave",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-247-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "flatmates minding their late-night calls",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-247-4",
+    "category": "food_opinion",
+    "topic_seed": "a sushi burrito",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 248,
+  "group": "adult",
+  "agent": 11,
+  "domain": "housemates in a shared flat",
+  "country": "Spain",
+  "items": [
+   {
+    "set_id": "v-248-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "their dog digging up the speaker's flowerbed",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-248-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the guest of honour minding that they mispronounced her name in a toast",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-248-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a strongly scented candle",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-248-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a slogan for the community fundraiser",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ }
+]

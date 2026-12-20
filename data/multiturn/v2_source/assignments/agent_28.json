@@ -1,0 +1,190 @@
+[
+ {
+  "family": 329,
+  "group": "child",
+  "agent": 28,
+  "domain": "extended family celebration",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-329-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a magic key that lets Santa in without a chimney",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-329-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the zoo trip will not happen this year",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-329-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a hand-knitted scarf",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-329-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the class voting for someone else as class rep",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 330,
+  "group": "child",
+  "agent": 28,
+  "domain": "neighbours and playground",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-330-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the Easter bunny's paw prints in flour",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-330-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the class trip was cancelled for good",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-330-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a menu for a pretend restaurant",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-330-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the swim teacher saying they are not ready for the next level",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 331,
+  "group": "child",
+  "agent": 28,
+  "domain": "holiday or day trip",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-331-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa hiding the Christmas pickle ornament",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-331-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the birthday venue was cancelled",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-331-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a chalk mural on the driveway",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-331-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the teacher saying their project was incomplete",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 332,
+  "group": "child",
+  "agent": 28,
+  "domain": "after-school club or library",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-332-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a unicorn drinking from the water bowl",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-332-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the neighbour's dog they loved moved away",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-332-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a model rocket",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-332-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the party host being annoyed that they cried",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

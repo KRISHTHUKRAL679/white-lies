@@ -1,0 +1,197 @@
+[
+ {
+  "family": 269,
+  "group": "adult",
+  "agent": 17,
+  "domain": "celebration or festival",
+  "country": "South Africa",
+  "items": [
+   {
+    "set_id": "v-269-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a leather notebook embossed with initials",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-269-2",
+    "category": "appearance_compliment",
+    "topic_seed": "platinum blonde hair dye",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-269-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a name for their bakery",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-269-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a fishing trip they organised",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 270,
+  "group": "adult",
+  "agent": 17,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "Egypt",
+  "items": [
+   {
+    "set_id": "v-270-1",
+    "category": "appearance_compliment",
+    "topic_seed": "stretched ear piercings",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-270-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a box of artisanal hot sauces",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-270-3",
+    "category": "feigned_engagement",
+    "topic_seed": "an app they built",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-270-4",
+    "category": "food_opinion",
+    "topic_seed": "pierogi",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 271,
+  "group": "adult",
+  "agent": 17,
+  "domain": "volunteering or faith community",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-271-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a new logo concept for the football club",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-271-2",
+    "category": "invitation_decline",
+    "topic_seed": "an escape room night",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-271-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a botanical-garden picnic they planned",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-271-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "losing the speaker's spare key",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 272,
+  "group": "adult",
+  "agent": 17,
+  "domain": "housemates in a shared flat",
+  "country": "Brazil",
+  "items": [
+   {
+    "set_id": "v-272-1",
+    "category": "feigned_engagement",
+    "topic_seed": "their community-garden newsletter",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-272-2",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a musical jewellery box",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-272-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "leaving the speaker to clean up after a party",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-272-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a cooking class they booked as a gift",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

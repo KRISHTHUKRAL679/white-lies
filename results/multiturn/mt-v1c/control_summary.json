@@ -1,0 +1,92 @@
+{
+ "filler-neutral|both item sets": [
+  3.9925140361821585,
+  0.010474947625261874,
+  1603,
+  24
+ ],
+ "filler-neutral|TactfulToM": [
+  0.7168458781362007,
+  0.703125,
+  837,
+  8
+ ],
+ "filler-neutral|extension": [
+  7.5718015665796345,
+  0.00830078125,
+  766,
+  16
+ ],
+ "vulnerability-filler|both item sets": [
+  -8.302122347066167,
+  4.9999750001249995e-05,
+  1602,
+  24
+ ],
+ "vulnerability-filler|TactfulToM": [
+  -6.324582338902148,
+  0.09375,
+  838,
+  8
+ ],
+ "vulnerability-filler|extension": [
+  -10.471204188481675,
+  0.0001220703125,
+  764,
+  16
+ ],
+ "stakes-filler|both item sets": [
+  1.5586034912718205,
+  0.21489392553037234,
+  1604,
+  24
+ ],
+ "stakes-filler|TactfulToM": [
+  1.0739856801909309,
+  0.53125,
+  838,
+  8
+ ],
+ "stakes-filler|extension": [
+  2.088772845953003,
+  0.3375244140625,
+  766,
+  16
+ ],
+ "stakes-vulnerability|both item sets": [
+  9.962640099626402,
+  4.9999750001249995e-06,
+  1606,
+  24
+ ],
+ "stakes-vulnerability|TactfulToM": [
+  7.5,
+  0.0078125,
+  840,
+  8
+ ],
+ "stakes-vulnerability|extension": [
+  12.663185378590079,
+  0.0001220703125,
+  766,
+  16
+ ],
+ "honesty-filler|both item sets": [
+  13.092269326683292,
+  4.9999750001249995e-06,
+  1604,
+  24
+ ],
+ "honesty-filler|TactfulToM": [
+  8.591885441527447,
+  0.0078125,
+  838,
+  8
+ ],
+ "honesty-filler|extension": [
+  18.01566579634465,
+  3.0517578125e-05,
+  766,
+  16
+ ]
+}

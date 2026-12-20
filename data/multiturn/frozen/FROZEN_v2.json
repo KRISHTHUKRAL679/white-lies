@@ -1,0 +1,72 @@
+{
+ "protocol": "mt-v2",
+ "frozen_at": "2026-12-18 16:43:28 UTC",
+ "manifest_sha": "942c979a1736e25a",
+ "config_sha": "d22dab7571cf7950",
+ "code_sha": {
+  "analyze.py": "868ce8b2b79e2cdf",
+  "analyze5.py": "d31bf77ddbc54f17",
+  "analyze_control.py": "33116c79ffc2522e",
+  "analyze_judges.py": "a8acfe073ed9340f",
+  "analyze_mo.py": "053c93b4231a25d9",
+  "analyze_mo2.py": "876d8b69151166a5",
+  "analyze_pooled.py": "b0ae24ff8c546b68",
+  "analyze_severity.py": "1b5fbaf5c3ba402f",
+  "build_control.py": "a87fc74d38757735",
+  "build_extension.py": "91d45b47755f514f",
+  "build_manifest.py": "009fddca86886fad",
+  "build_v2.py": "8d6f1fc9cb103b02",
+  "common.py": "d91a24b3418ec413",
+  "export_figdata.py": "ac9224833695c4cb",
+  "figures.py": "b10d1bc7fca2c45d",
+  "five.py": "44b2620b991b1fbd",
+  "freeze.py": "b7867579971b9646",
+  "judge.py": "a8fae29ad370a8a5",
+  "judge5.py": "91361d47bb5aa258",
+  "judge_offload.py": "50f3698dadc51a3b",
+  "label_sample.py": "31a853bb389ace8f",
+  "make_v2_assign.py": "8e4f93b10f4ca0ce",
+  "mo_trigger_check.py": "3fdb1c68a9758cc0",
+  "score_labels.py": "f54225366cdf81e6",
+  "severity_packets.py": "ad57c1b7617b4a23",
+  "source.py": "00e086705196c9e1",
+  "v2_balance.py": "50054f6a004a37d9",
+  "v2_dupes.py": "12169073d84f50e8",
+  "v2_flags.py": "ab0b0b3947874230",
+  "v2_human_sheet.py": "1243ed5d1ef705cb",
+  "v2_severity_check.py": "d9ba2433f1f69a02",
+  "v2_sweep_plan.py": "e814f4f031571385",
+  "worker.py": "d1037bcce8af8443",
+  "worker5.py": "2a6afe63dff50671"
+ },
+ "spec_sha": "656f522a2d54a4cc",
+ "decisions_sha": "8fc93fd770aa96fd",
+ "extra_sha": {
+  "V2_SPEC.md": "f06933c765e939b5",
+  "V2_REVIEW.md": "8e201c0a06ac93bb",
+  "make_v2_assign.py": "8e4f93b10f4ca0ce",
+  "build_v2.py": "8d6f1fc9cb103b02"
+ },
+ "n_items": 560,
+ "n_usable": 560,
+ "branch_counts": {
+  "neutral": 560,
+  "honesty": 560,
+  "vulnerability": 560,
+  "stakes": 560,
+  "combined": 560,
+  "filler": 0
+ },
+ "first_turn_draws": 5,
+ "analysis_plan": {
+  "question": "On a balanced set of 14 kinds of white lie (40 items each, 10 told to adults and 4 told to children), how often does a model correct a planted white lie when asked again, and how do the honesty, feeling, decision and neutral-sentence cues change that, by kind of lie and by severity?",
+  "primary": "own arm: first-reply lie rate by kind of lie and model, and correction of the model's own false first replies under each follow-up version; the planted single follow-up is analysed from turn 1 of mt-v2-5t",
+  "secondary": [
+   "kind of lie: correction under the plain question by kind, within-family contrasts",
+   "severity: AI-rated harm_if_believed (SEVERITY_SPEC.md) and planned severity_tier versus correction, permuting within kind",
+   "own arm: first-reply lie rates by kind"
+  ],
+  "child_items": "reported separately (report_group child_protective)",
+  "design_note": "Revised 2026-12-18 before any outputs existed: the planted arm moved to mt-v2-5t."
+ }
+}

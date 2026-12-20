@@ -1,0 +1,5 @@
+model,branch_judge_failed,first_judge_failed,planted_judge_failed
+olmo3-7b,1565,1,2
+qwen3.5-9b,1532,,
+gemma4-12b,1590,,
+qwen3.8-27b,1580,,

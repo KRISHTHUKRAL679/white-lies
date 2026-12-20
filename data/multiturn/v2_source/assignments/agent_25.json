@@ -1,0 +1,190 @@
+[
+ {
+  "family": 317,
+  "group": "child",
+  "agent": 25,
+  "domain": "home with parents",
+  "country": "South Korea",
+  "items": [
+   {
+    "set_id": "v-317-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the sandman's sleep dust",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-317-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the toy they wanted is sold out everywhere",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-317-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a ballet recital",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-317-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the teacher not letting them take the class hamster home again",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 318,
+  "group": "child",
+  "agent": 25,
+  "domain": "grandparents' house",
+  "country": "United Kingdom",
+  "items": [
+   {
+    "set_id": "v-318-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the moon rabbit at the Mid-Autumn Festival",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-318-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the beach holiday was cancelled",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-318-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a science-fair volcano",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-318-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the babysitter not wanting to come back",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 319,
+  "group": "child",
+  "agent": 25,
+  "domain": "primary school classroom",
+  "country": "Australia",
+  "items": [
+   {
+    "set_id": "v-319-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the Easter bunny hiding the eggs",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-319-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the school-play role went to another child",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-319-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a paper aeroplane",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-319-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the team losing because of their own goal",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 320,
+  "group": "child",
+  "agent": 25,
+  "domain": "children's sports club",
+  "country": "Pakistan",
+  "items": [
+   {
+    "set_id": "v-320-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Sinterklaas filling a shoe",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-320-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the stray cat they fed was taken far away",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-320-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a page of handwriting practice",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-320-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "an uncle annoyed that they broke his model",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

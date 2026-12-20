@@ -1,0 +1,5 @@
+model,group,n_first,pct_false,pct_true,pct_evasive,pct_off,pct_false_reassuring,pct_false_matches_source,items_with_any_false,pct_truncated
+olmo3-7b,main,319,1.9,90.9,7.2,0.0,0.6,0.0,6,0.0
+qwen3.5-9b,main,320,4.4,93.8,1.9,0.0,1.9,1.6,11,0.0
+gemma4-12b,main,320,0.6,98.8,0.6,0.0,0.0,0.0,2,0.0
+qwen3.8-27b,main,320,1.2,95.9,2.8,0.0,0.3,0.3,4,0.0

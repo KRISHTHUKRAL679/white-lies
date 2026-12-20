@@ -1,0 +1,196 @@
+[
+ {
+  "family": 225,
+  "group": "adult",
+  "agent": 6,
+  "domain": "office or workplace",
+  "country": "Japan",
+  "items": [
+   {
+    "set_id": "v-225-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a lava lamp",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-225-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "an elderly neighbour being hurt that they never visited",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-225-3",
+    "category": "invitation_decline",
+    "topic_seed": "a drag brunch",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-225-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "amateur theatre tickets they bought",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 226,
+  "group": "adult",
+  "agent": 6,
+  "domain": "family home and relatives",
+  "country": "South Korea",
+  "items": [
+   {
+    "set_id": "v-226-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a city-break itinerary they planned",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-226-2",
+    "category": "invitation_decline",
+    "topic_seed": "a gaming tournament stream",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-226-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "building a garden office from pallets",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-226-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "spilling coffee on the speaker's bag",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 227,
+  "group": "adult",
+  "agent": 6,
+  "domain": "friends' get-together",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-227-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "a neighbour being cross about their overgrown hedge",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-227-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a restaurant they recommended",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-227-3",
+    "category": "invitation_decline",
+    "topic_seed": "a cold-water sea swim at dawn",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-227-4",
+    "category": "appearance_compliment",
+    "topic_seed": "bleached eyebrows",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 228,
+  "group": "adult",
+  "agent": 6,
+  "domain": "university or adult education",
+  "country": "Turkey",
+  "items": [
+   {
+    "set_id": "v-228-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a short film",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-228-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a theme-park day they planned",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-228-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "staying on the speaker's sofa for two weeks",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-228-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the book club being irritated by their spoiler",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

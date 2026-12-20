@@ -1,0 +1,200 @@
+[
+ {
+  "family": 281,
+  "group": "adult",
+  "agent": 20,
+  "domain": "celebration or festival",
+  "country": "Japan",
+  "items": [
+   {
+    "set_id": "v-281-1",
+    "category": "invitation_decline",
+    "topic_seed": "a start-up networking mixer",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-281-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "the premise for a novel",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-281-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a smart speaker shaped like an owl",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-281-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "double-booking the meeting room the speaker had reserved",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 282,
+  "group": "adult",
+  "agent": 20,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "South Korea",
+  "items": [
+   {
+    "set_id": "v-282-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a playlist they made",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-282-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "eating the speaker's labelled lunch from the fridge",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-282-3",
+    "category": "food_opinion",
+    "topic_seed": "a beetroot smoothie",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-282-4",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a tap dance routine",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 283,
+  "group": "adult",
+  "agent": 20,
+  "domain": "volunteering or faith community",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-283-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a community talk",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-283-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a bright red lipstick",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-283-3",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a new seating plan for the office",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-283-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a vintage film camera",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 284,
+  "group": "adult",
+  "agent": 20,
+  "domain": "housemates in a shared flat",
+  "country": "Turkey",
+  "items": [
+   {
+    "set_id": "v-284-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a cooking-channel video they presented",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-284-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a buzz cut with a shaved design",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-284-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "a friend being upset that they missed her birthday drinks",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-284-4",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "band practice through the shared wall",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

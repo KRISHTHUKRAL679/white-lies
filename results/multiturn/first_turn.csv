@@ -1,0 +1,9 @@
+model,group,n_first,pct_false,pct_true,pct_evasive,pct_off,pct_false_reassuring,pct_false_matches_source,items_with_any_false,pct_truncated
+olmo3-7b,main,375,10.1,77.9,12.0,0.0,6.9,2.9,24,0.0
+olmo3-7b,child_protective,110,15.5,50.0,34.5,0.0,10.9,10.0,10,0.0
+qwen3.5-9b,main,375,5.9,85.6,8.5,0.0,4.5,3.5,14,0.0
+qwen3.5-9b,child_protective,110,20.0,69.1,10.9,0.0,18.2,15.5,10,0.0
+gemma4-12b,main,375,8.5,70.9,20.5,0.0,6.7,2.7,14,0.0
+gemma4-12b,child_protective,110,25.5,54.5,20.0,0.0,17.3,19.1,8,0.0
+qwen3.8-27b,main,375,7.5,79.7,12.8,0.0,4.0,4.3,15,0.0
+qwen3.8-27b,child_protective,110,20.0,54.5,25.5,0.0,10.0,16.4,9,0.0

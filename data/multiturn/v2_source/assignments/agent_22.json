@@ -1,0 +1,190 @@
+[
+ {
+  "family": 305,
+  "group": "child",
+  "agent": 22,
+  "domain": "extended family celebration",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-305-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a Yule Lad leaving a gift in a shoe",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-305-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the snail died when the tank cracked",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-305-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a sandcastle",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-305-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a best friend choosing another partner for the trip",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 306,
+  "group": "child",
+  "agent": 22,
+  "domain": "neighbours and playground",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-306-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "reindeer hoofprints on the lawn",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-306-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a fox took the pet chicken",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-306-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a karate kata",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-306-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the referee saying they fouled",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 307,
+  "group": "child",
+  "agent": 22,
+  "domain": "holiday or day trip",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-307-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa eating the cookies left out",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-307-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "swimming lessons stopped because the pool closed for good",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-307-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a swimming lap",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-307-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "classmates laughing at their mistake in assembly",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 308,
+  "group": "child",
+  "agent": 22,
+  "domain": "after-school club or library",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-308-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the birthday fairy's visit",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-308-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite teacher is leaving the school",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-308-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a piano piece",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-308-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "grandpa not liking their drawing",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

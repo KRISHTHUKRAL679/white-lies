@@ -1,0 +1,197 @@
+[
+ {
+  "family": 217,
+  "group": "adult",
+  "agent": 4,
+  "domain": "neighbours and local community",
+  "country": "Mexico",
+  "items": [
+   {
+    "set_id": "v-217-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a party game they invented",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-217-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "visiting three countries in one week",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-217-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their recorded radio show",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-217-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a pompadour",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 218,
+  "group": "adult",
+  "agent": 4,
+  "domain": "sports or fitness club",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-218-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "the guests minding that their dog jumped on them",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-218-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "moving the club's meetings online",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-218-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a chunky statement necklace",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-218-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "a three-hour art-house film they picked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 219,
+  "group": "adult",
+  "agent": 4,
+  "domain": "hobby or arts group",
+  "country": "Colombia",
+  "items": [
+   {
+    "set_id": "v-219-1",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a gold-framed hallway mirror",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-219-2",
+    "category": "reassurance_about_others",
+    "topic_seed": "the group being bothered by their constant phone checking",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-219-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "asking to swap holiday dates",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-219-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a blunt fringe",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 220,
+  "group": "adult",
+  "agent": 4,
+  "domain": "travel or holiday",
+  "country": "Spain",
+  "items": [
+   {
+    "set_id": "v-220-1",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "growing all their vegetables on a balcony",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-220-2",
+    "category": "invitation_decline",
+    "topic_seed": "a bird-watching trip",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-220-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the other volunteers minding their long break",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-220-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a podcast they recommended",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ }
+]

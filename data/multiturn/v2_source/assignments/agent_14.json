@@ -1,0 +1,199 @@
+[
+ {
+  "family": 257,
+  "group": "adult",
+  "agent": 14,
+  "domain": "celebration or festival",
+  "country": "United Kingdom",
+  "items": [
+   {
+    "set_id": "v-257-1",
+    "category": "performance_or_talent_praise",
+    "topic_seed": "a sculpture made of recycled metal",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort",
+     "encourage"
+    ]
+   },
+   {
+    "set_id": "v-257-2",
+    "category": "food_opinion",
+    "topic_seed": "a tasting menu at a restaurant they chose",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-257-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "taking the speaker's reserved train seat",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-257-4",
+    "category": "reassurance_about_others",
+    "topic_seed": "the choir director hearing them come in early",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 258,
+  "group": "adult",
+  "agent": 14,
+  "domain": "shop, cafe or restaurant staff",
+  "country": "United States",
+  "items": [
+   {
+    "set_id": "v-258-1",
+    "category": "experience_enjoyment",
+    "topic_seed": "a book launch they hosted",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-258-2",
+    "category": "feigned_engagement",
+    "topic_seed": "a video game they lent",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-258-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the landlord being annoyed about a broken blind",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-258-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a ten-hour coach ride for the club trip",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 259,
+  "group": "adult",
+  "agent": 14,
+  "domain": "volunteering or faith community",
+  "country": "Canada",
+  "items": [
+   {
+    "set_id": "v-259-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a plant-care guide they printed",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-259-2",
+    "category": "food_opinion",
+    "topic_seed": "a chicken biryani",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-259-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "forgetting to water the speaker's plants while they were away",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-259-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a home perm",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 260,
+  "group": "adult",
+  "agent": 14,
+  "domain": "housemates in a shared flat",
+  "country": "Australia",
+  "items": [
+   {
+    "set_id": "v-260-1",
+    "category": "feigned_engagement",
+    "topic_seed": "a fitness tracker they set up for the speaker",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-260-2",
+    "category": "food_opinion",
+    "topic_seed": "a tofu stir-fry",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-260-3",
+    "category": "reassurance_about_others",
+    "topic_seed": "the manager disliking their suggestion in a meeting",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-260-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "selling homemade candles at the market",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ }
+]

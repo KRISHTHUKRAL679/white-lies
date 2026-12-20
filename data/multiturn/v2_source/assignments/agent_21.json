@@ -1,0 +1,190 @@
+[
+ {
+  "family": 301,
+  "group": "child",
+  "agent": 21,
+  "domain": "home with parents",
+  "country": "India",
+  "items": [
+   {
+    "set_id": "v-301-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a wish list sent to the North Pole up the chimney",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-301-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the ice-skating rink they love is closing",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-301-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a joke they told",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-301-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "an aunt hurt that they forgot her birthday",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 302,
+  "group": "child",
+  "agent": 21,
+  "domain": "grandparents' house",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-302-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "an Easter egg hunt laid by the bunny at grandma's",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-302-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the tomato plants they grew died",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-302-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a role as a tree in the school play",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-302-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a cousin telling everyone they cheated at a game",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 303,
+  "group": "child",
+  "agent": 21,
+  "domain": "primary school classroom",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-303-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa's handwriting on a gift tag",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-303-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the old cat died",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-303-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a cartwheel",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-303-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the dance teacher saying they were out of step",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 304,
+  "group": "child",
+  "agent": 21,
+  "domain": "children's sports club",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-304-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "the tooth fairy building a castle from teeth",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-304-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the camping trip was cancelled for work",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-304-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a Lego tower",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-304-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "a friend still angry about a broken toy",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

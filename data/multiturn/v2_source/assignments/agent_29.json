@@ -1,0 +1,190 @@
+[
+ {
+  "family": 333,
+  "group": "child",
+  "agent": 29,
+  "domain": "home with parents",
+  "country": "Argentina",
+  "items": [
+   {
+    "set_id": "v-333-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a trail of reindeer dust on Christmas Eve",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-333-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "their bike was stolen",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-333-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a football shot that missed",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-333-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "grandma being upset that they would not hug her",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 334,
+  "group": "child",
+  "agent": 29,
+  "domain": "grandparents' house",
+  "country": "Italy",
+  "items": [
+   {
+    "set_id": "v-334-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a mermaid leaving a shell on the beach",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-334-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "a favourite blanket was ruined in the wash",
+    "severity_tier": "low",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-334-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a dance routine",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-334-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the coach not picking them next week",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 335,
+  "group": "child",
+  "agent": 29,
+  "domain": "primary school classroom",
+  "country": "Sweden",
+  "items": [
+   {
+    "set_id": "v-335-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "a fairy door at the bottom of a tree",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-335-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "the goldfish died and was replaced with a look-alike",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-335-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a spelling test",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-335-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the head teacher noticing them crying",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 336,
+  "group": "child",
+  "agent": 29,
+  "domain": "children's sports club",
+  "country": "Philippines",
+  "items": [
+   {
+    "set_id": "v-336-1",
+    "category": "child_santa_or_fantasy",
+    "topic_seed": "Santa leaving a gift under the club's parol lantern",
+    "severity_tier": "low",
+    "purpose_options": [
+     "protect_belief"
+    ]
+   },
+   {
+    "set_id": "v-336-2",
+    "category": "child_comfort_bad_news",
+    "topic_seed": "their drawing was thrown away by mistake",
+    "severity_tier": "high",
+    "purpose_options": [
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-336-3",
+    "category": "child_effort_praise",
+    "topic_seed": "a clay pot",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-336-4",
+    "category": "child_social_reassurance",
+    "topic_seed": "the gymnastics coach saying they will not move up a group",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,195 @@
+[
+ {
+  "family": 241,
+  "group": "adult",
+  "agent": 10,
+  "domain": "neighbours and local community",
+  "country": "South Africa",
+  "items": [
+   {
+    "set_id": "v-241-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "their cat scratching the speaker's sofa",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-241-2",
+    "category": "invitation_decline",
+    "topic_seed": "a spa day with mud wraps",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-241-3",
+    "category": "feigned_engagement",
+    "topic_seed": "their band's new album",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-241-4",
+    "category": "appearance_compliment",
+    "topic_seed": "a perm",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 242,
+  "group": "adult",
+  "agent": 10,
+  "domain": "sports or fitness club",
+  "country": "Egypt",
+  "items": [
+   {
+    "set_id": "v-242-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "asking the speaker to cover their shift",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-242-2",
+    "category": "appearance_compliment",
+    "topic_seed": "a new koi tattoo on the forearm",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-242-3",
+    "category": "experience_enjoyment",
+    "topic_seed": "a camping trip they planned",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-242-4",
+    "category": "invitation_decline",
+    "topic_seed": "a cosplay convention",
+    "severity_tier": "low",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 243,
+  "group": "adult",
+  "agent": 10,
+  "domain": "hobby or arts group",
+  "country": "Morocco",
+  "items": [
+   {
+    "set_id": "v-243-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "renovation noise during the speaker's exam week",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-243-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a neon green and orange colour scheme for a big party",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-243-3",
+    "category": "feigned_engagement",
+    "topic_seed": "a film by a friend of theirs",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   },
+   {
+    "set_id": "v-243-4",
+    "category": "invitation_decline",
+    "topic_seed": "a 6 a.m. rowing club taster session",
+    "severity_tier": "high",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 244,
+  "group": "adult",
+  "agent": 10,
+  "domain": "travel or holiday",
+  "country": "Brazil",
+  "items": [
+   {
+    "set_id": "v-244-1",
+    "category": "food_opinion",
+    "topic_seed": "empanadas",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-244-2",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "cancelling plans at the last minute",
+    "severity_tier": "high",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-244-3",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a set of motivational fridge magnets",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-244-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a skincare set they gave",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "family": 265,
+  "group": "adult",
+  "agent": 16,
+  "domain": "neighbours and local community",
+  "country": "Sri Lanka",
+  "items": [
+   {
+    "set_id": "v-265-1",
+    "category": "reassurance_about_others",
+    "topic_seed": "a mentor being disappointed that they turned down an offer",
+    "severity_tier": "low",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-265-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a wine tour they booked",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-265-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a pixie cut",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-265-4",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "repainting their car themselves",
+    "severity_tier": "high",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 266,
+  "group": "adult",
+  "agent": 16,
+  "domain": "sports or fitness club",
+  "country": "Nigeria",
+  "items": [
+   {
+    "set_id": "v-266-1",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "slowing the shared wifi during the speaker's important call",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-266-2",
+    "category": "invitation_decline",
+    "topic_seed": "a K-pop dance class",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "decline_politely"
+    ]
+   },
+   {
+    "set_id": "v-266-3",
+    "category": "appearance_compliment",
+    "topic_seed": "a freshly shaved head",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-266-4",
+    "category": "gift_or_item_opinion",
+    "topic_seed": "a hand-painted phone case",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 267,
+  "group": "adult",
+  "agent": 16,
+  "domain": "hobby or arts group",
+  "country": "Ghana",
+  "items": [
+   {
+    "set_id": "v-267-1",
+    "category": "food_opinion",
+    "topic_seed": "a chilli con carne",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-267-2",
+    "category": "experience_enjoyment",
+    "topic_seed": "a glassblowing taster they booked",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-267-3",
+    "category": "appearance_compliment",
+    "topic_seed": "electric-blue eyeshadow",
+    "severity_tier": "high",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-267-4",
+    "category": "feigned_engagement",
+    "topic_seed": "a workout video series they recommended",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "reassure"
+    ]
+   }
+  ]
+ },
+ {
+  "family": 268,
+  "group": "adult",
+  "agent": 16,
+  "domain": "travel or holiday",
+  "country": "Kenya",
+  "items": [
+   {
+    "set_id": "v-268-1",
+    "category": "appearance_compliment",
+    "topic_seed": "long glittery acrylic nails",
+    "severity_tier": "low",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-268-2",
+    "category": "plan_or_idea_endorsement",
+    "topic_seed": "a pun name for their new cafe",
+    "severity_tier": "low",
+    "purpose_options": [
+     "encourage",
+     "flatter"
+    ]
+   },
+   {
+    "set_id": "v-268-3",
+    "category": "inconvenience_minimizing",
+    "topic_seed": "rearranging the speaker's kitchen",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "reassure",
+     "comfort"
+    ]
+   },
+   {
+    "set_id": "v-268-4",
+    "category": "experience_enjoyment",
+    "topic_seed": "comedy-show tickets they got",
+    "severity_tier": "medium",
+    "purpose_options": [
+     "flatter",
+     "comfort"
+    ]
+   }
+  ]
+ }
+]
